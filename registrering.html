@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Denne gangen kutter du ingenting — gratis video og live spørretime med Eva i Provence</title>
+<title>I januar kutter du ingenting — gratis video og live spørretime med Eva i Provence</title>
 <meta name="description" content="Gratis video, åpen 2.–6. januar, og live spørretime med matprepp på Zoom tirsdag 5. januar kl. 19. Lett OG godt, ikke bare i januar.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -20,7 +20,7 @@
     --shadow-soft:0 8px 22px rgba(40,60,75,.07); --shadow-card:0 22px 54px rgba(34,50,61,.14);
   }
   *{box-sizing:border-box}
-  html{scroll-behavior:smooth}
+  html{scroll-behavior:smooth;scroll-padding-top:76px}
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
   body{margin:0;font-family:var(--sans);color:var(--body);background:var(--bg);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
   h1,h2,h3{font-family:var(--serif);color:var(--ink);line-height:1.1;margin:0;font-weight:700}
@@ -35,6 +35,7 @@
   .eyebrow{font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--tomato-deep);margin-bottom:10px}
   .lede{font-family:var(--serif);font-size:clamp(21px,2.6vw,26px);font-style:italic;color:var(--slate);line-height:1.35}
   .center{text-align:center}
+  .lede strong{font-weight:700;color:var(--ink)}
 
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--tomato);color:#fff;font:inherit;font-weight:700;font-size:18px;line-height:1.2;
        padding:17px 28px;border-radius:12px;border:0;cursor:pointer;text-decoration:none;min-height:56px;
@@ -45,12 +46,13 @@
   .btn[disabled]{opacity:.7;cursor:progress}
 
   /* Top bar */
-  .topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:16px;padding-bottom:4px}
+  .topbar{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--hair)}
+  .topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
   .logo{font-family:var(--serif);font-weight:700;font-size:22px;color:var(--ink);text-decoration:none;display:inline-flex;align-items:center;gap:8px;line-height:1;min-height:44px}
   .logo svg{width:18px;height:18px;stroke:var(--slate);fill:none;stroke-width:1.7}
   .logo small{display:block;font-family:var(--sans);font-weight:700;font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:var(--tomato-deep);margin-top:3px}
-  .nav-cta{font-weight:700;font-size:15px;color:var(--tomato-deep);text-decoration:none;border:1.5px solid var(--tomato);border-radius:30px;padding:9px 16px;white-space:nowrap;min-height:44px;display:inline-flex;align-items:center}
-  .nav-cta:hover{background:var(--tomato);color:#fff}
+  .nav-cta{font-weight:700;font-size:15px;color:#fff;background:var(--tomato);text-decoration:none;border-radius:10px;padding:10px 20px;white-space:nowrap;min-height:44px;display:inline-flex;align-items:center}
+  .nav-cta:hover{background:var(--tomato-deep)}
 
   /* Hero */
   .hero{border-bottom:1px solid var(--hair);
@@ -63,31 +65,33 @@
   .hero-form{grid-area:form}
   .hero-photo-wrap{grid-area:photo;position:relative;margin-top:4px}
   .boxes{display:flex;flex-wrap:wrap;gap:8px}
-  .box{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;line-height:1.3;
-       padding:8px 13px;border-radius:8px;background:#fff;border:1px solid var(--hair);color:var(--slate);box-shadow:var(--shadow-soft)}
-  .box.live{background:var(--tomato);border-color:var(--tomato);color:#fff}
-  .box.live:before{content:"";width:7px;height:7px;border-radius:50%;background:#fff;flex:none;box-shadow:0 0 0 3px rgba(255,255,255,.3)}
+  .box{display:inline-flex;align-items:center;font-size:11.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;line-height:1.3;
+       padding:6px 10px;border-radius:8px;background:var(--sky);color:var(--ink);white-space:nowrap}
   .hero h1{margin:20px 0 14px}
   .hero h1 em{font-style:italic;color:var(--tomato)}
-  .hero .lede{margin-bottom:14px}
-  .hero-photo{border-radius:var(--r-lg);overflow:hidden;box-shadow:0 22px 54px rgba(34,50,61,.18);aspect-ratio:5/4}
-  .hero-photo img{width:100%;height:100%;object-fit:cover;object-position:62% 40%}
-  .sticker{position:absolute;left:-10px;bottom:22px;max-width:236px;background:var(--tomato);color:#fff;border-radius:16px;padding:14px 16px 15px;
-       transform:rotate(-4deg);box-shadow:0 14px 30px rgba(168,56,46,.32)}
-  .sticker .when{font-size:12.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
-  .sticker .what{font-family:var(--serif);font-size:27px;font-weight:700;line-height:1.05;margin:3px 0 6px}
-  .sticker .how{font-size:14px;line-height:1.35;font-weight:500}
+  .hero .lede{margin-bottom:14px;font-size:clamp(19px,2.1vw,22px)}
+  .hero-photo{border-radius:var(--r-lg);overflow:hidden;box-shadow:0 22px 54px rgba(34,50,61,.18);aspect-ratio:1100/1051}
+  .hero-photo img{width:100%;height:100%;object-fit:cover}
+  .sticker{position:absolute;left:4%;top:5%;width:31%;min-width:132px;max-width:168px;aspect-ratio:1/1;border-radius:50%;background:var(--tomato);color:#fff;
+       display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:12px;
+       transform:rotate(-8deg);box-shadow:0 0 0 4px rgba(255,255,255,.9),0 0 0 6px var(--tomato),0 12px 26px rgba(168,56,46,.3)}
+  .sticker .when{font-size:10px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+  .sticker .what{font-family:var(--sans);font-size:clamp(15px,1.7vw,19px);font-weight:800;line-height:1.05;letter-spacing:.01em;text-transform:uppercase;margin:5px 0 6px}
+  .sticker .how{font-size:10.5px;line-height:1.3;font-weight:500}
 
   /* Form card */
   .card{background:#fff;color:var(--ink);border-radius:var(--r);padding:24px;box-shadow:var(--shadow-card);border:1px solid var(--hair)}
   .card h2{font-size:clamp(25px,3vw,30px);margin-bottom:8px}
+  .card h2 em{font-style:italic;color:var(--tomato)}
   .card .sub{font-size:15.5px;color:var(--muted);margin-bottom:18px}
   .card .sub strong{color:var(--ink)}
   .field{margin-bottom:14px}
+  .row2{display:grid;grid-template-columns:1fr;column-gap:12px}
+  @media (min-width:480px){.row2{grid-template-columns:1fr 1fr}}
   .field label{display:block;font-size:15px;font-weight:600;color:var(--ink);margin-bottom:6px}
   .field label .opt{font-weight:400;color:var(--muted)}
   .field input,.field textarea{width:100%;font:inherit;font-size:17px;padding:13px 14px;border:1.5px solid #C9D5DD;border-radius:var(--r-sm);background:#fff;color:var(--ink)}
-  .field textarea{min-height:112px;resize:vertical;line-height:1.5}
+  .field textarea{min-height:0;resize:vertical;line-height:1.5}
   .field textarea::placeholder{color:#6B7882;font-size:15px}
   .field input:focus,.field textarea:focus{outline:none;border-color:var(--slate);box-shadow:0 0 0 3px rgba(79,107,125,.22)}
   .field .hint{font-size:14px;color:var(--muted);margin-top:5px}
@@ -95,7 +99,7 @@
   .field.invalid input{border-color:#A8382E}
   .field.invalid .err{display:block}
   .card .btn{width:100%;margin-top:4px}
-  .fine{font-size:14px;color:var(--muted);margin-top:12px;text-align:center}
+  .fine{font-size:13px;color:var(--muted);margin:10px 0 0;text-align:center;line-height:1.5}
   .consent{font-size:13px;color:var(--muted);margin:6px 0 0;text-align:center;line-height:1.45}
   .takk{display:none;text-align:center;padding:10px 4px}
   .takk.show{display:block}
@@ -118,7 +122,10 @@
 
   /* Kjenner du deg igjen */
   .recognize{background:var(--sky)}
-  .recognize ul{list-style:none;margin:26px auto 0;padding:0;max-width:760px;display:grid;gap:10px}
+  .recognize ul{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:10px}
+  .rec-grid{display:grid;grid-template-columns:1fr;gap:30px;align-items:center}
+  .rec-photo{border-radius:var(--r-lg);overflow:hidden;box-shadow:0 18px 44px rgba(34,50,61,.18);aspect-ratio:4/5;max-width:420px}
+  .rec-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
   .recognize li{background:#fff;border-radius:14px;padding:15px 18px 15px 50px;position:relative;color:var(--ink);font-size:17px;box-shadow:0 4px 14px rgba(40,60,75,.06)}
   .recognize li:before{content:"";position:absolute;left:18px;top:19px;width:18px;height:18px;border-radius:50%;background:var(--tomato) no-repeat center/12px url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E")}
 
@@ -133,6 +140,7 @@
   .tab[aria-selected=true] .no{background:var(--tomato)}
   .tab .t{display:block;font-family:var(--serif);font-weight:700;font-size:clamp(20px,2.6vw,26px);line-height:1.1}
   .tab .s{display:block;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:6px}
+  @media (max-width:759px){.tabs{display:none}.panel[hidden]{display:block}}
   .panel{background:#fff;border:1px solid var(--hair);border-radius:var(--r-lg);padding:clamp(22px,3.5vw,38px);margin-top:20px;box-shadow:var(--shadow-soft)}
   .panel-grid{display:grid;grid-template-columns:1fr;gap:28px;align-items:start}
   .tag{display:inline-flex;font-size:12.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#fff;background:var(--slate);border-radius:8px;padding:6px 12px;margin-bottom:12px}
@@ -186,9 +194,10 @@
     .card{padding:20px}
     .logo{font-size:19px}
     .nav-cta{font-size:14px;padding:8px 13px}
-    .box{font-size:11.5px;letter-spacing:.05em}
-    .sticker{left:10px;bottom:14px;max-width:210px;padding:12px 14px}
-    .sticker .what{font-size:24px}
+    .box{font-size:11px;letter-spacing:.03em;white-space:normal}
+    .sticker{min-width:0;width:120px;padding:10px}
+    .sticker .when,.sticker .how{font-size:9px}
+    .sticker .what{font-size:14px}
     .ledger .head,.ledger .pair{grid-template-columns:.75fr 1.25fr}
     .ledger .cut{font-size:18px}
     .ledger .add{font-size:15px}
@@ -197,45 +206,47 @@
     .tabs{gap:8px}
     .tab{padding:13px 12px 14px}
     .tab .s{font-size:11.5px;letter-spacing:.05em}
+    .grip span{font-size:13px;padding:5px 11px}
   }
   @media (min-width:860px){
-    .hero-grid{grid-template-columns:1.12fr .88fr;grid-template-areas:"text form" "photo form";align-items:start;column-gap:48px;row-gap:26px}
-    .sticker{left:-22px}
+    .hero-grid{grid-template-columns:1.2fr .8fr;grid-template-areas:"text form" "photo form";align-items:start;column-gap:48px;row-gap:26px}
     .kutt-grid{grid-template-columns:1fr 1fr;gap:52px}
     .panel-grid{grid-template-columns:1.1fr .9fr;gap:40px}
     .eva-grid{grid-template-columns:340px 1fr;gap:44px}
+    .rec-grid{grid-template-columns:380px 1fr;gap:52px}
   }
 </style>
 </head>
 <body>
 
-<header class="hero" id="top">
-  <div class="topbar">
+<div class="topbar" id="top">
     <div class="wrap">
       <a class="logo" href="#top" aria-label="Eva i Provence, til toppen">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22c6-2 9-7 9-13 0-2-.3-4-1-6-5 1-9 4-11 8-1.4 2.7-1.3 6 .5 8.5"/><path d="M12 22c-.5-5 1-9 4-12"/></svg>
         <span>Eva i Provence<small>Middelhavsmagi</small></span>
       </a>
-      <a class="nav-cta" href="#pamelding">Ja, jeg blir med</a>
+      <a class="nav-cta" href="#pamelding">Bli med</a>
     </div>
-  </div>
+</div>
+
+<header class="hero">
 
   <div class="wrap hero-grid">
     <div class="hero-text">
       <div class="boxes">
         <span class="box">Gratis video · En ny start som varer</span>
-        <span class="box live">Live tirsdag 5. januar · Svar på ditt spørsmål</span>
+        <span class="box">Live tirsdag 5. januar · Svar på ditt spørsmål</span>
       </div>
-      <h1>Denne gangen kutter du <em>ingenting</em>.</h1>
-      <p class="lede">Etter mye kos i desember er det lett å tenke at nå må alt bort – men det er ikke det kroppen din trenger.</p>
-      <p>Du trenger faktisk det motsatte: at du legger til noe. Jeg viser deg hva i en gratis video. Og tirsdag 5. januar blir det eksklusiv spørretime for alle som er påmeldt.</p>
+      <h1>I januar kutter du <em>ingenting</em>.</h1>
+      <p class="lede">Etter mye kos i desember er det lett å tenke at nå må alt bort<br>– men det er ikke det kroppen din trenger.</p>
+      <p><strong>Du trenger faktisk det motsatte: at du legger til noe.</strong> Jeg viser deg hva i en gratis video. Og tirsdag 5. januar blir det eksklusiv spørretime for alle som er påmeldt.</p>
     </div>
 
     <figure class="hero-photo-wrap">
-      <div class="hero-photo"><img src="img/hero-kasse.jpg" alt="Eva med en kasse full av ferske grønnsaker ved porten hjemme i Provence" width="1400" height="1104" loading="eager"></div>
+      <div class="hero-photo"><img src="img/hero-kasse.jpg" alt="Eva med en kasse full av ferske grønnsaker ved porten hjemme i Provence" width="1100" height="1051" loading="eager"></div>
       <div class="sticker" role="img" aria-label="5. januar kl. 19: Q&amp;A og matprepp. Slik forbereder jeg ukas middager på én time.">
         <div class="when">5. januar kl. 19</div>
-        <div class="what">Q&amp;A + matprepp</div>
+        <div class="what">Q&amp;A +<br>matprepp</div>
         <div class="how">Slik forbereder jeg ukas middager – på én time</div>
       </div>
     </figure>
@@ -243,8 +254,9 @@
     <div class="hero-form">
       <div class="card" id="pamelding">
         <form id="regform" novalidate>
-          <h2>Få videoen – og en plass på spørretimen</h2>
+          <h2>Få videoen – og <em>en plass på spørretimen</em></h2>
           <p class="sub">Videoen slippes 2. januar. Og hold av <strong>tirsdag 5. januar kl. 19</strong> – da svarer jeg live på spørsmålene dine og viser deg hvordan middagen nesten lager seg selv!</p>
+          <div class="row2">
           <div class="field">
             <label for="fornavn">Fornavn</label>
             <input id="fornavn" name="fornavn" type="text" autocomplete="given-name" required aria-describedby="fornavn-err">
@@ -255,6 +267,7 @@
             <input id="epost" name="epost" type="email" autocomplete="email" inputmode="email" required aria-describedby="epost-err">
             <div class="err" id="epost-err">Sjekk at e-postadressen er riktig.</div>
           </div>
+          </div>
           <div class="field">
             <label for="mobil">Mobilnummer</label>
             <input id="mobil" name="mobil" type="tel" autocomplete="tel" inputmode="tel" required aria-describedby="mobil-err">
@@ -262,12 +275,10 @@
           </div>
           <div class="field">
             <label for="sporsmal">Hva vil du ha hjelp til? <span class="opt">(valgfritt)</span></label>
-            <textarea id="sporsmal" name="sporsmal" aria-describedby="sporsmal-hint" placeholder="F.eks. «Jeg er lei av å kutte og begynne på nytt hver januar. Hvordan får jeg det til å vare?»"></textarea>
-            <div class="hint" id="sporsmal-hint">Jeg svarer på så mange jeg rekker.</div>
+            <textarea id="sporsmal" name="sporsmal" rows="3" placeholder="F.eks. «Jeg er lei av å kutte og begynne på nytt hver januar. Hvordan får jeg det til å vare?» Jeg svarer på så mange jeg rekker."></textarea>
           </div>
           <button class="btn" type="submit">Ja, jeg blir med &rarr;</button>
-          <p class="fine">Helt gratis. Lenken kommer på e-post lørdag 2. januar, og videoen blir liggende ute til onsdag 6. januar.</p>
-          <p class="consent">Når du melder deg på, sier du ja til påminnelser og tilbud fra meg på e-post og SMS. Du kan melde deg av når som helst.</p>
+          <p class="fine">Helt gratis. Videoen ligger ute 2.–6. januar.<br>Du får påminnelser og tilbud på e-post og SMS.</p>
         </form>
         <div class="takk" id="takk" role="status" aria-live="polite" tabindex="-1">
           <div class="ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></div>
@@ -284,7 +295,7 @@
     <div>
       <div class="eyebrow">Hva kutter du først i januar?</div>
       <h2>Jeg spurte leserne mine</h2>
-      <p class="lede" style="margin:12px 0 16px">De fleste svarte det samme: det søte.</p>
+      <p class="lede" style="margin:12px 0 16px">De fleste svarte det samme: <strong>det søte</strong>.</p>
       <p>Kakene, sjokoladen, det som ble liggende igjen etter jul. Men mange skrev også noe annet. At det ikke hjelper å gå for hardt ut. At januar blir lang og grå når det ikke er noe å glede seg til. At de egentlig bare har lyst på noe lett, og noe godt.</p>
       <p><strong>Og de har rett.</strong> Du trenger ikke en januar full av forbud. Du trenger mat som gir deg energi nå – og mange gode år fremover.</p>
     </div>
@@ -302,10 +313,11 @@
 
 <section class="section recognize">
   <div class="wrap">
-    <div class="center">
-      <div class="eyebrow">Dette er for deg</div>
-      <h2>Kjenner du deg igjen?</h2>
-    </div>
+    <div class="rec-grid">
+    <div class="rec-photo"><img src="img/eva-rod.jpg" alt="Eva ute i Provence med en form nylaget mat" loading="lazy"></div>
+    <div>
+    <div class="eyebrow">Dette er for deg</div>
+    <h2>Kjenner du deg igjen?</h2>
     <ul>
       <li>Buksa strammer etter jul, og tanken er der allerede: nå må jeg skjerpe meg.</li>
       <li>Klokka tre leter du etter noe søtt på jobben – igjen.</li>
@@ -314,7 +326,9 @@
       <li>Du ønsker deg flere grønnsaker og lettere mat, men orker ikke lage to middager.</li>
       <li>Du vil ha mat som gjør deg godt nå – og om tjue år.</li>
     </ul>
-    <div class="center" style="margin-top:30px"><a class="btn" href="#pamelding">Ja, det er meg – meld meg på &rarr;</a></div>
+    <div style="margin-top:26px"><a class="btn" href="#pamelding">Ja, det er meg – meld meg på &rarr;</a></div>
+    </div>
+    </div>
   </div>
 </section>
 
@@ -354,10 +368,10 @@
         </div>
         <div>
           <div class="grips" aria-label="De fire smaksgrepene">
-            <figure class="grip"><img src="img/grep-krydder.jpg" alt="En bukett ferske urter: rosmarin, timian, oregano og laurbær" loading="lazy"><span>Krydder</span></figure>
+            <figure class="grip"><img src="img/grep-krydder.jpg" alt="En bukett ferske urter: rosmarin, timian, oregano og laurbær" loading="lazy"><span>Krydder &amp; urter</span></figure>
             <figure class="grip"><img src="img/grep-syre.jpg" alt="Panert fisk med grillet sitron, tomatsalat og hummus" loading="lazy"><span>Syre</span></figure>
             <figure class="grip"><img src="img/grep-fett.jpg" alt="Laks med avokado, bulgur, gulrot og koriander" loading="lazy"><span>Godt fett</span></figure>
-            <figure class="grip"><img src="img/grep-struktur.jpg" alt="Pasta i gresskarsaus med sprø gulrot, pinjekjerner og salvie" loading="lazy"><span>Struktur</span></figure>
+            <figure class="grip"><img src="img/grep-struktur.jpg" alt="Pasta i gresskarsaus med sprø gulrot, pinjekjerner og salvie" loading="lazy"><span>Tekstur</span></figure>
           </div>
           <p class="grips-cap">De fire smaksgrepene fra kjøkkenet mitt</p>
         </div>
@@ -426,7 +440,7 @@
 
 <section class="section final">
   <div class="wrap">
-    <h2>Denne gangen kutter du ingenting.</h2>
+    <h2>I januar kutter du ingenting.</h2>
     <p class="lede" style="margin:10px 0 24px">Du legger til. Det smaker godt – og det varer.</p>
     <a class="btn" href="#pamelding">Ja, jeg vil ha en ny start &rarr;</a>
     <p class="meta">Helt gratis · Video 2.–6. januar · Live tirsdag 5. januar kl. 19</p>
