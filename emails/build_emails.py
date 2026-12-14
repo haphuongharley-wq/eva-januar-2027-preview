@@ -92,47 +92,25 @@ EMAILS = [
         ],
     },
     {
-        "id": "E2-ikke-pameldt", "send": "Søndag 27.12 kl. 10.00", "to": "Ikke påmeldt (uten tag «Januar 2027 – VSL+Q&A påmeldt»)",
+        "id": "E2", "send": "Søndag 27.12 kl. 10.00", "to": "Hele lista, unntatt kunder (påmeldte og ikke påmeldte)",
         "subject": "Kjenner du deg litt tung nå?", "subject_b": "Det første gode valget for 2027",
         "preview": "Ikke et forbud. Bare noe friskt som smaker godt.",
         "hero": ("e2-hero.jpg", "Appelsin, kanel og rosmarin på et vinterbord"),
         "body": E2_BODY + [
             ("button", "Ja, jeg blir med →"),
             ("sign", "God romjul,"),
-            ("ps", PS_NOT_REC + " Meld deg på og skriv spørsmålet ditt i skjemaet, så svarer jeg på det live."),
+            ("ps", PS_NOT_REC + " Er du allerede påmeldt, trenger du ikke gjøre noe mer. Har du ikke sendt meg spørsmålet ditt ennå, kan du bare svare på denne e-posten."),
         ],
     },
     {
-        "id": "E2-pameldt", "send": "Søndag 27.12 kl. 10.00", "to": "Påmeldt (med tag «Januar 2027 – VSL+Q&A påmeldt»)",
-        "subject": "Kjenner du deg litt tung nå?", "subject_b": "Det første gode valget for 2027",
-        "preview": "Ikke et forbud. Bare noe friskt som smaker godt.",
-        "hero": ("e2-hero.jpg", "Appelsin, kanel og rosmarin på et vinterbord"),
-        "body": E2_BODY + [
-            ("note", "Du er allerede påmeldt, så du trenger ikke gjøre noe mer. Lenken til videoen kommer på e-post lørdag morgen."),
-            ("sign", "God romjul,"),
-            ("ps", "Har du sendt meg spørsmålet ditt? Hvis ikke, svar på denne e-posten. Jeg leser alle sammen. Husk at spørretimen ikke tas opp, så hold av tirsdag 5. januar kl. 19."),
-        ],
-    },
-    {
-        "id": "E3-ikke-pameldt", "send": "Onsdag 30.12 kl. 10.00", "to": "Ikke påmeldt (uten tag «Januar 2027 – VSL+Q&A påmeldt»)",
+        "id": "E3", "send": "Onsdag 30.12 kl. 10.00", "to": "Hele lista, unntatt kunder (påmeldte og ikke påmeldte)",
         "subject": "Slik slipper du å starte 2027 tung og trøtt", "subject_b": "Et bedre år begynner ikke med et forbud",
         "preview": "Tre små grep for nyttårsaften, og en god frokost 1. januar",
-        "hero": ("e3-hero.jpg", "Eva smiler ute i Provence"),
+        "hero": ("e3-hero.jpg", "En varm grønnsaksuppe i en dyp tallerken"),
         "body": E3_BODY + [
             ("button", "Meld meg på før videoen kommer →"),
             ("sign", "Godt nyttår!"),
-            ("ps", PS_NOT_REC + " Skriv spørsmålet ditt i skjemaet når du melder deg på, så svarer jeg på det live."),
-        ],
-    },
-    {
-        "id": "E3-pameldt", "send": "Onsdag 30.12 kl. 10.00", "to": "Påmeldt (med tag «Januar 2027 – VSL+Q&A påmeldt»)",
-        "subject": "Slik slipper du å starte 2027 tung og trøtt", "subject_b": "Et bedre år begynner ikke med et forbud",
-        "preview": "Tre små grep for nyttårsaften, og en god frokost 1. januar",
-        "hero": ("e3-hero.jpg", "Eva smiler ute i Provence"),
-        "body": E3_BODY + [
-            ("note", "Du er påmeldt, så lenken til videoen kommer rett i innboksen din lørdag morgen."),
-            ("sign", "Godt nyttår – vi ses lørdag!"),
-            ("ps", "Har du et spørsmål du vil at jeg skal svare på tirsdag? Svar på denne e-posten. Spørretimen tas ikke opp, så hold av kvelden."),
+            ("ps", PS_NOT_REC + " Er du allerede påmeldt, kommer lenken til videoen rett i innboksen din lørdag morgen. Vil du at jeg skal svare på spørsmålet ditt tirsdag, kan du svare på denne e-posten."),
         ],
     },
 ]
@@ -244,7 +222,7 @@ def main():
                     f"<td>{html.escape(e['to'])}</td><td>{html.escape(e['subject'])}</td></tr>")
     index = (head("Invitasjoner januar 2027") + '<div class="top"><a href="../index.html">← Kampanjeplanen</a> &nbsp; <a href="../registrering.html">Påmeldingssiden →</a></div><div class="wrap">'
              + "<h1>Invitasjoner januar 2027</h1><p>Klikk en e-post for forhåndsvisning. Hver side har en «Kopier Kajabi-HTML»-knapp: "
-             + "lim inn i en Custom Code-blokk i Kajabi. Alle tider er norsk tid. E2 og E3 har to versjoner: ikke påmeldt og påmeldt.</p>"
+             + "lim inn i en Custom Code-blokk i Kajabi. Alle tider er norsk tid. Samme e-post går til både påmeldte og ikke påmeldte.</p>"
              + '<table class="list"><tr><th>#</th><th>Sendes</th><th>Mottakere</th><th>Emne</th></tr>' + "".join(rows) + "</table></div></body></html>")
     (OUT / "index.html").write_text(index, encoding="utf-8")
     print("built", len(EMAILS), "emails")
