@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Live 5. januar – slides og manus · Eva i Provence</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500;1,600&family=Hanken+Grotesk:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* Slides render at 1280x720 and scale to the window. ?notes shows every slide with Eva's talking notes. */
+:root{--bg:#FBFAF7;--sky:#DCE9F1;--sky-soft:#EEF4F8;--slate:#4F6B7D;--ink:#22323D;--body:#36434C;--muted:#56646E;--hair:#E2E8EC;
+--tomato:#C8473B;--tomato-deep:#A8382E;--sans:'Hanken Grotesk',system-ui,sans-serif;--serif:'Cormorant Garamond',Georgia,serif}
+*{box-sizing:border-box}
+html,body{margin:0;background:#1d262d;font-family:var(--sans);color:var(--body)}
+.stage{position:fixed;inset:0;display:flex;align-items:center;justify-content:center}
+.slide{width:1280px;height:720px;background:var(--bg);position:relative;overflow:hidden;flex:none;transform-origin:center}
+.deck .slide{display:none}.deck .slide.on{display:block}
+.pad{position:absolute;inset:56px 72px 92px}
+h1,h2{font-family:var(--serif);color:var(--ink);margin:0;line-height:1.05;font-weight:700}
+h1{font-size:76px}h2{font-size:56px;margin-bottom:26px}
+h1 em,h2 em{color:var(--tomato);font-style:italic}
+.kicker{font-size:18px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--tomato-deep);margin-bottom:16px}
+.big{font-size:30px;line-height:1.4;color:var(--body)}
+.quote{font-family:var(--serif);font-style:italic;font-size:58px;line-height:1.15;color:var(--ink)}
+.quote b{color:var(--tomato);font-weight:600}
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;height:100%;align-items:center}
+.photo{width:100%;height:100%;border-radius:22px;overflow:hidden;background:var(--sky)}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.ph{width:100%;height:100%;border-radius:22px;border:3px dashed #B9C9D4;background:var(--sky-soft);display:flex;align-items:center;justify-content:center;
+text-align:center;padding:30px;font-size:24px;color:var(--slate);font-weight:600}
+.list{list-style:none;margin:0;padding:0}
+.list li{font-size:30px;line-height:1.35;padding:12px 0 12px 46px;position:relative;color:var(--ink);border-top:1px solid var(--hair)}
+.list li:first-child{border-top:0}
+.list li:before{content:"";position:absolute;left:0;top:22px;width:26px;height:26px;border-radius:50%;background:var(--tomato)}
+.list.num{counter-reset:n}.list.num li:before{counter-increment:n;content:counter(n);color:#fff;font-size:16px;font-weight:800;display:flex;align-items:center;justify-content:center;top:19px;width:30px;height:30px;background:var(--slate)}
+.chips{display:flex;flex-wrap:wrap;gap:14px}
+.chip{background:#fff;border:2px solid var(--hair);border-radius:40px;padding:14px 26px;font-size:28px;font-weight:600;color:var(--ink)}
+.chip.hot{border-color:var(--tomato);color:var(--tomato-deep)}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.trio div{background:#fff;border-radius:18px;padding:26px 26px 30px;border:2px solid var(--hair)}
+.trio small{display:block;font-size:17px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;margin-bottom:12px}
+.trio .cut small{color:var(--muted)}.trio .cut p{text-decoration:line-through;text-decoration-color:var(--tomato);color:var(--muted)}
+.trio .add{background:var(--sky)}.trio .add small{color:var(--slate)}
+.trio .do{border-color:var(--tomato)}.trio .do small{color:var(--tomato-deep)}
+.trio p{margin:0;font-size:29px;line-height:1.3;color:var(--ink);font-weight:600}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:10px}
+.grid4 figure{margin:0;border-radius:16px;overflow:hidden;aspect-ratio:1;position:relative}
+.grid4 img{width:100%;height:100%;object-fit:cover}
+.grid4 span{position:absolute;left:12px;bottom:12px;background:#fff;border-radius:30px;padding:6px 16px;font-weight:700;font-size:20px;color:var(--ink)}
+.choice{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.choice div{border-radius:20px;padding:34px;border:2px solid var(--hair);background:#fff}
+.choice div.two{background:var(--sky);border-color:var(--slate)}
+.choice h3{font-family:var(--serif);font-size:40px;margin:0 0 12px;color:var(--ink)}
+.choice p{font-size:26px;line-height:1.4;margin:0}
+.price{display:flex;align-items:baseline;gap:30px;margin:6px 0 18px}
+.price s{font-size:40px;color:var(--muted)}
+.price b{font-family:var(--serif);font-size:120px;color:var(--tomato);line-height:1}
+.facts{font-size:26px;line-height:1.6;color:var(--ink);max-width:740px}
+.facts b{color:var(--tomato-deep)}
+/* QR card: shown wherever the course is on screen */
+.qr{position:absolute;right:72px;bottom:96px;width:340px;background:#fff;border-radius:20px;padding:20px;text-align:center;box-shadow:0 14px 40px rgba(34,50,61,.16)}
+.qr img{width:200px;height:200px;display:block;margin:0 auto 10px}
+.qr .url{font-weight:800;font-size:16px;color:var(--ink);white-space:nowrap}
+.qr .cap{font-size:15px;color:var(--muted);margin-top:4px}
+.qr.mini{width:250px;padding:12px;bottom:92px}.qr.mini img{width:120px;height:120px;margin-bottom:6px}.qr.mini .url{font-size:12px}.qr.mini .cap{font-size:12px}
+.fix{background:#FFF1A8}
+/* agenda bar */
+.bar{position:absolute;left:0;right:0;bottom:0;height:64px;background:#fff;border-top:1px solid var(--hair);display:flex;align-items:center;gap:8px;padding:0 72px}
+.bar span{font-size:16px;font-weight:700;color:#9AA7B0;padding:6px 14px;border-radius:30px;white-space:nowrap}
+.bar span.done{color:var(--slate)}.bar span.done:before{content:"✓ "}
+.bar span.now{background:var(--tomato);color:#fff}
+.bar .brand{margin-left:auto;font-family:var(--serif);font-size:22px;color:var(--ink);font-weight:700;padding:0}
+/* title slide */
+.title{display:grid;grid-template-columns:1fr 1fr;height:100%}
+.title .t{padding:80px 60px 80px 72px;display:flex;flex-direction:column;justify-content:center}
+.title .photo{border-radius:0}
+/* navigation */
+.nav{position:fixed;top:8px;right:12px;color:#9fb0bb;font-size:13px;opacity:.6;transition:opacity .4s}.nav.gone{opacity:0;pointer-events:none}
+/* notes mode */
+.notes .stage{position:static;display:block;padding:30px 0}
+.notes body,.notes{background:#EEF2F5}
+.row{display:grid;grid-template-columns:auto 1fr;gap:28px;max-width:1500px;margin:0 auto 34px;padding:0 24px;align-items:start}
+.row .slide{transform:scale(.5);transform-origin:top left;margin-right:-640px;margin-bottom:-360px;box-shadow:0 6px 24px rgba(0,0,0,.15)}
+.note{background:#fff;border-radius:14px;padding:20px 24px;font-size:16px;line-height:1.6;color:#22323D;border:1px solid #DDE4E9}
+.note .tm{font-weight:800;color:#A8382E;font-size:14px;letter-spacing:.08em;text-transform:uppercase}
+.note p{margin:8px 0}
+.note .chat{background:#EEF4F8;border-left:4px solid #4F6B7D;padding:8px 12px;border-radius:6px;margin:8px 0;font-family:ui-monospace,Menlo,monospace;font-size:14px}
+.note .chat:before{content:"LIM INN I CHAT: ";font-weight:800;color:#4F6B7D;font-family:var(--sans)}
+.note .do{color:#56646E;font-style:italic}
+.head{max-width:1500px;margin:0 auto 24px;padding:0 24px;font-size:16px;line-height:1.6}
+.head h1{font-size:40px;margin-bottom:8px}
+.head a{color:#A8382E;font-weight:700}
+@media print{.notes body{background:#fff}.row{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="stage" id="stage"></div>
+<div class="nav" id="nav">← → bla · F fullskjerm · <a href="?notes" style="color:inherit">manus</a></div>
+
+<script>
+// Course sales page. Not built yet: when the January sales page exists, change URL and regenerate img/live-qr.svg.
+var URL_SHORT = "challenge.evaiprovence.no/januar-kurs";
+var QR = '<div class="qr"><img src="img/live-qr.svg" alt="QR-kode til kurssiden"><div class="url">' + URL_SHORT + '</div><div class="cap">Skann med mobilkameraet</div></div>';
+var QRMINI = QR.replace('class="qr"', 'class="qr mini"');
+var AGENDA = ["Spørsmålene deres", "Søndagstimen", "Tirsdagsmiddagen", "De to største spørsmålene", "Oppskriften"];
+
+// sec: index into AGENDA (agenda bar), html: slide body, note: Eva's talking notes (Norwegian).
+// In notes: [chat] lines are messages Eva pastes into the Zoom chat herself; ⟦…⟧ = to be filled or confirmed.
+var S = [
+{sec:-1, html:
+ '<div class="title"><div class="t"><div class="kicker">Live med Eva · tirsdag 5. januar</div><h1>Et bedre 2027 –<br><em>uten å kutte noe</em></h1>'+
+ '<p class="big" style="margin-top:26px">Spørsmål og svar · matprepp · en oppskrift bare for deg som er her</p></div>'+
+ '<div class="photo"><img src="img/hero-kasse.jpg" alt=""></div></div>',
+ note:'<p class="tm">18.55–19.02 · Før start</p><p class="do">Åpne rommet 18.55. Del skjermen med denne siden i fullskjerm. Ha kurssiden og oppskrift-PDF-en åpne i egne faner. Slå IKKE på opptak.</p><p>Hilse på dem som kommer inn: «Hei, så hyggelig at du er her! Skriv i chatten hvor du sitter – og hva du spiste til middag i dag.»</p><p class="do">Vent til ca. 19.02 før du går videre.</p>'},
+
+{sec:-1, html:
+ '<div class="pad"><div class="kicker">I kveld</div><h2>Kveldens plan</h2><ul class="list num">'+
+ '<li>Svar på spørsmålene dere har sendt meg</li><li>Søndagstimen: slik forbereder jeg ukas middager</li><li>Tirsdagsmiddagen: fra kjøleskap til tallerken på 15 minutter</li>'+
+ '<li>De to spørsmålene flest av dere stilte</li><li><b>Helt til slutt:</b> en oppskrift – bare for deg som er her live</li></ul></div>',
+ note:'<p class="tm">19.02 · 2 min · Åpne tre løkker</p><p>«I kveld svarer jeg på spørsmålene dere har sendt meg. Så viser jeg dere hvordan jeg forbereder ukas middager på én time – og hva som skjer på tirsdag, når det blir middag på femten minutter.»</p><p>«De to spørsmålene flest av dere stilte, sparer jeg til slutt. Underveis forteller jeg også hvordan du kan fortsette med meg i januar. Og helt til slutt får du en oppskrift som bare dere som er her live, får. Så bli med helt til slutten.»</p><p class="chat">Velkommen! Oppskriften deles helt til slutt – bare for deg som er her live.</p>'},
+
+{sec:0, html:
+ '<div class="pad"><div class="kicker">Dere spurte</div><h2>Dette lurer dere på</h2><div class="chips">'+
+ '<span class="chip">Det søte etter jul</span><span class="chip">Enkel fisk</span><span class="chip">«Alt i ett» i ovnen</span><span class="chip">Grønnsakene</span>'+
+ '<span class="chip">Brødet</span><span class="chip">Tid i hverdagen</span><span class="chip">Familien</span><span class="chip hot">«Hvordan får jeg det til å vare?»</span></div>'+
+ '<p class="big" style="margin-top:40px">⟦Oppdateres 3.1 med spørsmålene fra skjemaet⟧</p></div>',
+ note:'<p class="tm">19.04 · 2 min</p><p>Fortell generelt hva folk har spurt om. Ingen navn. «Nesten alle spør om det samme, på en eller annen måte: Hvordan får jeg det til å vare denne gangen?»</p><p>«Kjenner du mønsteret? I januar kutter vi alt. I februar er vi tilbake der vi var. Det er ikke viljestyrken det er noe galt med. Det er metoden.»</p>'},
+
+{sec:0, html:
+ '<div class="pad" style="display:flex;align-items:center"><p class="quote">«2027 blir ikke bedre av at du kutter mest.<br>Det blir bedre av at du <b>legger til</b> – og har en plan som gjør det lett.»</p></div>',
+ note:'<p class="tm">19.06 · 1 min</p><p>Les sitatet. «Det er det kvelden handler om.»</p>'},
+
+{sec:0, html:
+ '<div class="pad"><div class="kicker">Slik svarer jeg i kveld</div><h2>Tre steg for hvert spørsmål</h2><div class="trio">'+
+ '<div class="cut"><small>Det du vil kutte</small><p>…</p></div><div class="add"><small>Legg til i stedet</small><p>…</p></div><div class="do"><small>Gjør dette i uka</small><p>…</p></div></div></div>',
+ note:'<p class="tm">19.07 · 30 sek</p><p>«For hvert spørsmål får du tre ting: det du har lyst til å kutte, hva du legger til i stedet – og én ting du kan gjøre allerede denne uka.»</p>'},
+
+{sec:0, html:
+ '<div class="pad"><div class="kicker">Spørsmål 1</div><h2>«Hvordan blir jeg kvitt søtsuget etter jul?»</h2><div class="trio">'+
+ '<div class="cut"><small>Det du vil kutte</small><p>Alt som er søtt</p></div><div class="add"><small>Legg til i stedet</small><p>Mørk sjokolade og ristede mandler – etter middag</p></div>'+
+ '<div class="do"><small>Gjør dette i uka</small><p>Ha noe godt klart til klokka tre</p></div></div></div>',
+ note:'<p class="tm">19.08 · 5 min</p><p>Svar med egne ord. ⟦Eva: ditt beste grep mot søtsuget⟧</p><p><b>Frø om kurset (én setning, ikke salg):</b> «I kurset har jeg en hel modul om dette. Men her er det viktigste fra den, som du kan bruke fra i morgen: …»</p><p class="do">Les spørsmål fra chatten som passer temaet.</p>'},
+
+{sec:0, html:
+ '<div class="split"><div class="pad" style="position:static;padding:56px 0 92px 72px"><div class="kicker">Spørsmål 2</div><h2>«Noe enkelt med fisk?»</h2><div class="trio" style="grid-template-columns:1fr">'+
+ '<div class="add"><small>Legg til i stedet</small><p>Én langpanne: fisk, grønnsaker, olivenolje, sitron</p></div><div class="do"><small>Gjør dette i uka</small><p>⟦Evas langpanne-oppskrift⟧</p></div></div></div>'+
+ '<div style="height:100%;padding:56px 72px 92px 0"><div class="photo"><img src="img/torsk.jpg" alt=""></div></div></div>',
+ note:'<p class="tm">19.13 · 5 min</p><p>Vis hvordan én langpanne blir middag uten mye jobb. ⟦Eva: konkrete mengder og tid⟧</p><p><b>Frø:</b> «Oppskriften med video står i kurset, steg for steg.»</p>'},
+
+{sec:0, html:
+ '<div class="pad"><div class="kicker">Spørsmål 3</div><h2>«Hvordan får jeg grønnsakene til å smake godt?»</h2>'+
+ '<div class="grid4"><figure><img src="img/grep-krydder.jpg" alt=""><span>Krydder &amp; urter</span></figure><figure><img src="img/grep-syre.jpg" alt=""><span>Syre</span></figure>'+
+ '<figure><img src="img/grep-fett.jpg" alt=""><span>Godt fett</span></figure><figure><img src="img/grep-struktur.jpg" alt=""><span>Tekstur</span></figure></div></div>',
+ note:'<p class="tm">19.18 · 5 min</p><p>De fire smaksgrepene. Ta også brødet: «Du trenger ikke kutte brødet. Ha det ved siden av noe godt.»</p><p><b>Frø:</b> «Dette er steg én i metoden min: matglede først.»</p>'},
+
+{sec:1, html:
+ '<div class="pad" style="display:flex;flex-direction:column;justify-content:center"><div class="kicker">Det dere spør mest om</div><p class="quote">«Jeg har ikke <b>tid</b>.»</p>'+
+ '<p class="big" style="margin-top:30px">Så nå viser jeg deg hva jeg gjør på søndag.</p></div>',
+ note:'<p class="tm">19.23 · 30 sek · Overgang til demo</p><p>«Og det dere spør mest om, er tid. Så nå skal jeg vise dere hva jeg gjør på søndag – én time, og så er ukas middager nesten ferdige.»</p>'},
+
+{sec:1, html:
+ '<div class="split" style="padding:0 72px 64px"><div><div class="kicker">Søndagstimen</div><h1 style="font-size:66px">Slik forbereder jeg ukas middager <em>på én time</em></h1></div>'+
+ '<div style="height:560px"><div class="ph">⟦Foto: råvarene på benken⟧</div></div></div>',
+ note:'<p class="tm">19.24 · 3 min · Demo del 1</p><p class="do">Du lager ikke maten live. Vis råvarene og bildene.</p><p>Gå gjennom råvarene: hvorfor du velger dem, og at alt finnes i en vanlig norsk butikk. ⟦Eva: råvareliste⟧</p>'},
+
+{sec:1, html:
+ '<div class="pad"><div class="kicker">Søndagstimen</div><h2>Én time, fire ting</h2><div class="grid4" style="height:420px">'+
+ '<div class="ph" style="font-size:20px">⟦Steg 1 + foto⟧</div><div class="ph" style="font-size:20px">⟦Steg 2 + foto⟧</div><div class="ph" style="font-size:20px">⟦Steg 3 + foto⟧</div><div class="ph" style="font-size:20px">⟦Steg 4 + foto⟧</div></div></div>',
+ note:'<p class="tm">19.27 · 4 min</p><p>Snakk gjennom hvert steg: hva du kutter, steker eller blander, og hvor lenge det tar. Vis gjerne hvordan du kutter på et bilde. ⟦Eva: de fire stegene⟧</p>'},
+
+{sec:1, html:
+ '<div class="split" style="padding:0 72px 64px"><div><div class="kicker">Planen for uka</div><h2>Ukemeny og handleliste</h2><p class="big">Jeg skriver den ut og henger den på kjøleskapet.</p></div>'+
+ '<div style="height:560px"><div class="ph">⟦Skjermbilde: ukemenyen i medlemsområdet⟧</div></div></div>',
+ note:'<p class="tm">19.31 · 2 min · Kurset vises som verktøy, ikke salg</p><p>«Dette er menyen jeg bruker denne uka. Den ligger her, i medlemsområdet, sammen med handlelisten. Jeg skriver den ut og henger den på kjøleskapet.»</p><p class="do">Ikke snakk om pris her.</p>'},
+
+{sec:2, html:
+ '<div class="pad"><div class="kicker">Spørsmålet mange av dere stilte</div><h2 style="max-width:760px">«Hvordan får jeg det til <em>å vare</em>?»</h2>'+
+ '<p class="big" style="max-width:780px">Ikke med viljestyrke. Med en plan for hver uke – så du slipper å finne ut av alt selv.</p>'+
+ '<p class="big" style="max-width:780px;margin-top:18px"><b style="color:var(--ink)">MiddelhavsMagi:</b> ukemeny, handleliste, oppskrifter og video – i 12 måneder, med meg.<br><b style="color:var(--tomato)">5.997 kr</b> til onsdag kl. 23.59.</p></div>'+QR,
+ note:'<p class="tm">19.33 · 2 min · OVERGANG A – kort, myk</p><p>«Nå er søndagen ferdig. Om litt viser jeg dere hva som skjer på tirsdag, når dette blir middag på femten minutter.»</p><p>«Men først svarer jeg på det mange av dere skrev: Hvordan får jeg det til å vare? Det ærlige svaret er: Du får det ikke til å vare med viljestyrke. Du får det til å vare når du har en plan for hver uke, så du slipper å finne ut av alt selv. Det er derfor jeg laget MiddelhavsMagi: ukemeny, handleliste, oppskrifter og video, i tolv måneder, med meg.»</p><p>«I kveld koster det 5.997 kroner, fram til i morgen kl. 23.59. Lenken ligger i chatten, og du kan skanne koden – for deg som allerede vet at du vil være med. Jeg forteller mer om litt.»</p><p class="chat">Kurset (5.997 kr til onsdag kl. 23.59): https://' + URL_SHORT + '</p><p><b>Rett tilbake:</b> «Nå – tirsdag.» Gå videre med en gang.</p>'},
+
+{sec:2, html:
+ '<div class="split" style="padding:0 72px 64px"><div><div class="kicker">Tirsdag kl. 17.30</div><h2>Middag på <em>15 minutter</em></h2><p class="big">Fra søndagstimen til tallerken.</p></div>'+
+ '<div style="height:560px"><div class="ph">⟦Foto: middagen settes sammen⟧</div></div></div>',
+ note:'<p class="tm">19.35 · 5 min · Demo del 2</p><p>Vis hvordan boksene fra søndag blir tirsdagsmiddag. Nevn gjerne de andre dagene kort. ⟦Eva: tirsdagsmiddagen + resten av uka⟧</p>'},
+
+{sec:2, html:
+ '<div class="split" style="padding:0 72px 64px"><div><p class="quote" style="font-size:52px">Ingen kjedelige matbokser.<br>Ingen to middager.<br><b>Ingenting du måtte kutte.</b></p></div>'+
+ '<div style="height:560px"><div class="ph">⟦Foto: ferdig tallerken⟧<br>eller hold den ferdige tallerkenen opp mot kamera</div></div></div>',
+ note:'<p class="tm">19.40 · 2 min · Toppen av kvelden</p><p class="do">Hold opp tallerkenen du laget på forhånd (som du har gjort før), eller vis bildet.</p><p>«Her. Femten minutter. Ingen kjedelige matbokser. Ingen to middager. Og ingenting du måtte kutte.»</p>'},
+
+{sec:3, html:
+ '<div class="pad"><div class="kicker">Fem minutter, så de to største spørsmålene – og oppskriften</div><h2>Du har to valg</h2><div class="choice">'+
+ '<div><h3>1. Gjør det selv</h3><p>Ta med deg det du har lært i kveld. Det fungerer – du har nok til en god uke.</p></div>'+
+ '<div class="two"><h3>2. Ikke alene</h3><p>En ny plan hver uke, i et helt år – med meg ved siden av deg.</p></div></div></div>',
+ note:'<p class="tm">19.42 · 2 min · OVERGANG B</p><p>«Nå vil jeg bruke fem minutter på å snakke ærlig med deg som sitter og tenker "dette vil jeg". Etterpå svarer jeg på de to spørsmålene flest av dere sendte. Og så får dere oppskriften.»</p><p>«Du har to valg nå. Det første: Du tar med deg det du har lært i kveld, og gjør det selv. Ærlig talt – det fungerer. Du har nok til en god uke. Det andre: Du slipper å gjøre det alene. Du får en ny plan hver uke, sånn som den du nettopp så, i et helt år – med meg ved siden av deg.»</p>'},
+
+{sec:3, html:
+ '<div class="pad"><div class="kicker">MiddelhavsMagi-metoden</div><h2>Fire steg i riktig rekkefølge</h2><ul class="list num" style="max-width:780px">'+
+ '<li>Matglede først</li><li>Mat som møter kroppen din der den er nå</li><li>Magien i små vaner</li><li>Mestring i hverdagen <span style="color:var(--muted)">– søndagstimen</span></li></ul></div>'+QRMINI,
+ note:'<p class="tm">19.44 · 1 min</p><p>«Det du så i kveld, følger fire steg. Matglede først. Mat som møter kroppen din der den er nå. Små vaner. Og mestring i hverdagen – det var søndagstimen.»</p>'},
+
+{sec:3, html:
+ '<div class="pad"><div class="kicker">Dette får du</div><h2>MiddelhavsMagi</h2><ul class="list" style="max-width:760px">'+
+ '<li>10 moduler, steg for steg</li><li>100+ oppskrifter og 100+ videoer</li><li>Ukemenyer og ferdige handlelister</li><li>12 måneder med meg: 2 livesendinger i måneden</li><li>Facebook-gruppa</li>'+
+ '<li class="fix">⟦Bonuser? Eva bekrefter⟧</li></ul></div>'+QRMINI,
+ note:'<p class="tm">19.45 · 2 min</p><p>Knytt hvert punkt til kvelden: «Ukemenyen og handlelisten – det er den du så på skjermen. Hver uke.» «To livesendinger i måneden – akkurat som i kveld, men bare for oss i kurset.»</p>'},
+
+{sec:3, html:
+ '<div class="pad"><div class="kicker">Til onsdag 6. januar kl. 23.59</div><div class="price"><s>9.997 kr</s><s>6.997 kr</s><b>5.997 kr</b></div>'+
+ '<p class="facts">Del opp med Klarna: <span class="fix">⟦fra 260 kr/mnd – sjekk i Edpay⟧</span><br><b>14 dagers garanti:</b> prøv de to første modulene. Passer det ikke, får du alle pengene tilbake.</p></div>'+QR,
+ note:'<p class="tm">19.47 · 2 min</p><p>«Normalprisen er 9.997 kroner. Webinarprisen er 6.997. Fram til i morgen kl. 23.59 er den 5.997 kroner. Du kan dele den opp med Klarna.»</p><p>«Og jeg vet hvordan det føles å betale for noe og så ligge våken og lure. Derfor har du fjorten dager. Gå inn, se de to første modulene, lag dine første middager. Passer det ikke, sender du meg én e-post, og du får alle pengene tilbake.»</p>'},
+
+{sec:3, html:
+ '<div class="pad"><div class="kicker">Er du med?</div><h2>Skriv <em>JA</em> i chatten<br>når du er inne</h2><p class="big" style="max-width:720px">Da kan du starte på ukemenyen allerede denne uka.</p></div>'+QR,
+ note:'<p class="tm">19.49 · 2 min · Første avslutning</p><p>«Lenken ligger i chatten, og du kan skanne koden med mobilen. Går du inn i kveld, kan du starte på ukemenyen allerede denne uka ⟦bekreft: tilgang med en gang⟧. Skriv JA i chatten når du er inne, så jeg kan ønske deg velkommen.»</p><p class="chat">Her er kurset – 5.997 kr til onsdag kl. 23.59: https://' + URL_SHORT + '</p><p class="do">Ønsk velkommen med fornavn når noen skriver JA, også under neste del.</p><p><b>Rett videre (ingen pause, ikke "noen spørsmål?"):</b> «Og nå – de to spørsmålene flest av dere sendte.»</p>'},
+
+{sec:3, html:
+ '<div class="pad"><div class="kicker">De to største spørsmålene</div><h2>1. «Jeg har prøvd alt. Hvorfor skulle dette være annerledes?»</h2>'+
+ '<h2 style="color:var(--muted);font-size:44px">2. «Familien min vil ikke spise sånn mat.»</h2></div>'+QRMINI,
+ note:'<p class="tm">19.51 · 6 min · Innvendinger som verdi</p><p><b>1.</b> «Det meste du har prøvd, har vært dietter. De starter med å kutte og bygger på viljestyrke – og viljestyrken tar slutt i februar. Når du legger til, trenger du ikke viljestyrke.» Avslutt: «Og er du fortsatt usikker, har du fjorten dager.»</p><p><b>2.</b> «Dette er vanlig, god mat. Hele familien spiser det samme. Ingen lager to middager.» ⟦Eva: et konkret eksempel fra ditt eget kjøkken⟧</p><p class="do">Ønsk velkommen til dem som skriver JA, mellom svarene.</p><p>Ta også ett eller to spørsmål fra chatten om kurset hvis de kommer. Svar kort, og pek på lenken.</p>'},
+
+{sec:4, html:
+ '<div class="pad" style="display:flex;flex-direction:column;justify-content:center;max-width:820px"><p class="quote" style="font-size:50px">Du har startet januar med et forbud før.<br>I år kan du starte med <b>noe annet</b>.</p>'+
+ '<p class="big" style="margin-top:26px">5.997 kr til onsdag kl. 23.59 · 14 dagers garanti</p></div>'+QR,
+ note:'<p class="tm">19.57 · 1 min · Andre avslutning</p><p>«Nå kommer oppskriften. Men før jeg deler den, vil jeg si én ting til deg som fortsatt kjenner etter. Du har sannsynligvis startet januar med et forbud før. Og du vet hvordan det gikk i februar. I år kan du starte med noe annet. Ikke et nytt forbud – men noen som viser deg hva du kan legge til, uke for uke. Det er 5.997 kroner til i morgen kl. 23.59, og du har fjorten dager til å prøve. Lenken er her.»</p><p class="chat">Kurset – siste kveld i morgen kl. 23.59: https://' + URL_SHORT + '</p><p class="do">Pause 2 sekunder. Så oppskriften.</p>'},
+
+{sec:4, html:
+ '<div class="split" style="padding:0 72px 64px"><div><div class="kicker">Som lovet</div><h2>Oppskriften – <em>bare for deg som er her</em></h2><p class="big">⟦Navn på oppskriften⟧<br>Lenken ligger i chatten.</p>'+
+ '<p class="big" style="margin-top:26px;font-family:var(--serif);font-style:italic;color:var(--tomato-deep)">Takk for i kveld – og godt nytt år!</p></div>'+
+ '<div style="height:560px"><div class="photo"><img src="img/linsegryte.jpg" alt=""></div></div></div>',
+ note:'<p class="tm">19.58 · 2 min · Slutt</p><p>«Og som lovet: her er oppskriften – bare for dere som er her.»</p><p class="chat">Oppskriften, bare for dere som var med i kveld: ⟦PDF-lenke⟧</p><p class="chat">Og kurset, til onsdag kl. 23.59: https://' + URL_SHORT + '</p><p>«Tusen takk for at dere tok denne kvelden med meg. Ses vi i kurset, gleder jeg meg til å lage mat sammen med deg i hele 2027.»</p><p class="do">Etterpå: noter 2–3 gode svar til e-posten etter livesendingen, og tell salg fra 19.00 til 21.00.</p>'}
+];
+
+function bar(sec){
+  if(sec<0) return "";
+  return '<div class="bar">' + AGENDA.map(function(a,i){return '<span class="'+(i<sec?'done':i===sec?'now':'')+'">'+a+'</span>';}).join("") + '<span class="brand">Eva i Provence</span></div>';
+}
+function slideHTML(s){ return '<section class="slide">' + s.html + bar(s.sec) + '</section>'; }
+
+var stage = document.getElementById("stage");
+if (location.search.indexOf("notes") > -1) {
+  document.documentElement.className = "notes";
+  document.getElementById("nav").remove();
+  stage.innerHTML = '<div class="head"><h1>Live 5. januar – slides og manus</h1><p>Eva er alene i kveld: hun deler skjermen, leser chatten og limer inn lenkene selv (tekstene står under «Lim inn i chat»). Gult/⟦…⟧ = Eva fyller ut eller bekrefter. Kurslenken og QR-koden peker til <b>' + URL_SHORT + '</b>, som må finnes før livesendingen. <a href="live.html">Vis som slides →</a></p></div>' +
+    S.map(function(s,i){return '<div class="row">' + slideHTML(s) + '<div class="note"><p class="tm">Slide ' + (i+1) + '</p>' + s.note + '</div></div>';}).join("");
+} else {
+  document.documentElement.className = "deck";
+  stage.innerHTML = S.map(slideHTML).join("");
+  var slides = stage.querySelectorAll(".slide"), cur = Math.max(0, Math.min(S.length-1, (parseInt(location.hash.slice(1),10)||1)-1));
+  function fit(){ var k=Math.min(innerWidth/1280, innerHeight/720); slides.forEach(function(x){x.style.transform="scale("+k+")";}); }
+  function show(i){ cur=Math.max(0,Math.min(S.length-1,i)); slides.forEach(function(x,j){x.classList.toggle("on",j===cur);}); history.replaceState(null,"","#"+(cur+1)); }
+  addEventListener("resize", fit);
+  addEventListener("keydown", function(e){
+    if(["ArrowRight","PageDown"," "].indexOf(e.key)>-1){e.preventDefault();show(cur+1);}
+    if(["ArrowLeft","PageUp"].indexOf(e.key)>-1){e.preventDefault();show(cur-1);}
+    if(e.key==="f"||e.key==="F"){document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen();}
+  });
+  stage.addEventListener("click", function(e){ show(e.clientX > innerWidth/2 ? cur+1 : cur-1); });
+  setTimeout(function(){var n=document.getElementById('nav');if(n)n.classList.add('gone');},4000);
+  fit(); show(cur);
+}
+</script>
+</body>
+</html>
