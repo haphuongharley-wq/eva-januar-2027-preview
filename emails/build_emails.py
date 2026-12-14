@@ -30,7 +30,7 @@ PARTS_E1 = [
      "i nesten hvert måltid her i Provence, og hvordan tallerkenen ser ut i praksis. Har du sett foredraget mitt før, "
      "får du det viktigste samlet – akkurat når du trenger det."),
     ("2. Live med meg på Zoom – tirsdag 5. januar kl. 19",
-     "Her svarer jeg på spørsmålene dine. Og så viser jeg deg hvordan jeg forbereder ukas middager på én time."),
+     "Her svarer jeg på spørsmålene dine. Og så viser jeg deg hvordan jeg forbereder ukas middager på én time. Og helt til slutt deler jeg en oppskrift – bare med dere som er med live."),
 ]
 
 E2_BODY = [
@@ -52,7 +52,7 @@ E2_BODY = [
     ("p", "I januar viser jeg deg hvordan du kan fortsette sånn – i hele måltider:"),
     ("parts", [("Lørdag 2. januar kl. 08.00", "En kort, gratis video. Den ligger ute til onsdag 6. januar."),
                ("Tirsdag 5. januar kl. 19 · live på Zoom",
-                "Jeg svarer på spørsmålene dine og viser hvordan jeg forbereder ukas middager på én time, så januar kjennes lett, uten at maten blir kjedelig.")]),
+                "Jeg svarer på spørsmålene dine og viser hvordan jeg forbereder ukas middager på én time, så januar kjennes lett, uten at maten blir kjedelig. Og helt til slutt deler jeg en oppskrift – bare med dere som er med live.")]),
 ]
 
 E3_BODY = [
@@ -68,7 +68,7 @@ E3_BODY = [
     ("p", "På lørdag viser jeg deg hva jeg gjør i stedet for å kutte:"),
     ("parts", [("Lørdag 2. januar kl. 08.00", "Den gratis videoen. Den ligger ute til onsdag 6. januar."),
                ("Tirsdag 5. januar kl. 19 · live på Zoom",
-                "Jeg svarer på spørsmålene dine og viser deg hvordan jeg forbereder ukas middager på én time.")]),
+                "Jeg svarer på spørsmålene dine og viser deg hvordan jeg forbereder ukas middager på én time. Og helt til slutt deler jeg en oppskrift – bare med dere som er med live.")]),
 ]
 
 EMAILS = [
