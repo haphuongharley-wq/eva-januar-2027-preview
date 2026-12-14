@@ -242,7 +242,7 @@ def main():
         (OUT / f"{e['id']}.html").write_text(page, encoding="utf-8")
         rows.append(f"<tr><td><a href=\"{e['id']}.html\">{e['id']}</a></td><td>{html.escape(e['send'])}</td>"
                     f"<td>{html.escape(e['to'])}</td><td>{html.escape(e['subject'])}</td></tr>")
-    index = (head("Invitasjoner januar 2027") + '<div class="top"><a href="../registrering.html">Påmeldingssiden →</a></div><div class="wrap">'
+    index = (head("Invitasjoner januar 2027") + '<div class="top"><a href="../index.html">← Kampanjeplanen</a> &nbsp; <a href="../registrering.html">Påmeldingssiden →</a></div><div class="wrap">'
              + "<h1>Invitasjoner januar 2027</h1><p>Klikk en e-post for forhåndsvisning. Hver side har en «Kopier Kajabi-HTML»-knapp: "
              + "lim inn i en Custom Code-blokk i Kajabi. Alle tider er norsk tid. E2 og E3 har to versjoner: ikke påmeldt og påmeldt.</p>"
              + '<table class="list"><tr><th>#</th><th>Sendes</th><th>Mottakere</th><th>Emne</th></tr>' + "".join(rows) + "</table></div></body></html>")
