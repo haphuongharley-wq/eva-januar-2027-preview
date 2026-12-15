@@ -20,7 +20,7 @@ C = {
     "serif": "Georgia,'Times New Roman',serif", "sans": "Helvetica,Arial,sans-serif",
 }
 
-PS_NOT_REC = "Spørretimen tas ikke opp."
+PS_NOT_REC = "Spørretimen tas ikke opp. Vil du se hvordan jeg gjør det, må du være med live."
 
 # Blocks: ("p", text) · ("h", heading) · ("list", [items]) · ("parts", [(title, text), ...])
 # · ("button", label) · ("sign", closing). Text supports **bold** and ⟦placeholder⟧.
@@ -29,46 +29,52 @@ PARTS_E1 = [
      "På under 20 minutter får du hele grunnmuren: hvorfor dietter sjelden varer, de fire smaksgrepene vi bruker "
      "i nesten hvert måltid her i Provence, og hvordan tallerkenen ser ut i praksis. Har du sett foredraget mitt før, "
      "får du det viktigste samlet – akkurat når du trenger det."),
-    ("2. Live med meg på Zoom – tirsdag 5. januar kl. 19",
-     "Her svarer jeg på spørsmålene dine. Og så viser jeg deg hvordan jeg forbereder ukas middager på én time. Og helt til slutt deler jeg en oppskrift – bare med dere som er med live."),
+    ("2. Q&A + matprepp, live på Zoom – tirsdag 5. januar kl. 19",
+     "Her svarer jeg på spørsmålene dine, og jeg viser deg hvordan jeg forbereder ukas middager – på én time. "
+     "Søndag ettermiddag: radioen på, og ovnen dufter av hvitløk og rosmarin. En time senere har jeg gjort tirsdagen min en stor tjeneste. "
+     "Og helt til slutt deler jeg en oppskrift – bare med dere som er med live."),
 ]
 
 E2_BODY = [
     ("p", "Hei {{ first_name }},"),
-    ("p", "Romjula er en rar tid. Ingen vet helt hvilken dag det er, kakeboksen er fortsatt halvfull, og om morgenen kjennes kroppen litt tung og trøtt."),
-    ("p", "Sånn har mange det etter noen uker med julebord, ribbe, pinnekjøtt, gløgg og et glass eller to. Det er ingenting å skamme seg over. Det var jul!"),
-    ("p", "Det er nå tanken pleier å komme: «Fra 1. januar kutter jeg alt.»"),
-    ("p", "Jeg forstår den godt. Men når alt skal bort, blir januar grå. Og i februar er mange tilbake der de startet."),
-    ("p", "Så i dag vil jeg foreslå det motsatte: Legg til noe. Noe friskt, som smaker godt."),
-    ("h", "Tre glass jeg lager i romjula"),
-    ("p", "Fyll en mugge med kaldt vann, ha i det du vil, og la den stå en time i kjøleskapet:"),
-    ("list", ["**⟦Sitron og rosmarin⟧:** friskt og litt urtete",
-              "**⟦Appelsin og kanel⟧:** smaker litt jul, bare lettere",
-              "**⟦Agurk og mynte⟧:** kjølig og rent"]),
-    ("p", "Det er noe helt annet enn brus og søtt. Og det er godt."),
-    ("h", "Og en liten shot om morgenen"),
-    ("p", "⟦Riv en bit fersk ingefær, press over en halv sitron og ha i en teskje honning. Rør ut med en skvett varmt vann.⟧ Friskt, litt sterkt – du våkner av det."),
+    ("p", "Har du allerede bestemt hva du skal kutte i januar?"),
+    ("p", "Etter jula kjennes kroppen som en julestrømpe stappet full. Og det er nå tanken pleier å komme: «Fra 1. januar skal alt bort.»"),
+    ("p", "Mange har lyst på en detox nå. Jeg forstår det godt. Men en detox er over før den har begynt å smake."),
+    ("p", "Så i dag vil jeg gi deg noe du kan beholde – fordi det er godt."),
+    ("h", "Rosa vinteriste med hibiskus og blodappelsin"),
+    ("list", ["Hibiskuste, trukket og avkjølt – gir dyp rosa farge og en frisk, syrlig smak",
+              "Saften av 1 blodappelsin (ca. 1 dl), og noen skiver i mugga",
+              "1 kanelstang og litt mynte"]),
+    ("p", "Hell alt i en glassmugge og sett den i kjøleskapet. Et høyt glass med is, syrlig hibiskus og en skvis blodappelsin er det første som får deg til å kjenne deg lettere igjen."),
+    ("p", "Du åpner kjøleskapet, og der står den rosa mugga og gløder. Du drikker fordi du har lyst – ikke fordi du burde."),
+    ("h", "Og et lite triks: isbiter med Provence-vri"),
+    ("p", "Frys sitronskall og rosmarin, eller granateplekjerner og mynte, i isbitbrettet. Ha i to isbiter i et glass vann, hør det klirre – og plutselig føles en vanlig tirsdag som en terrasse i Provence."),
+    ("p", "Jeg finner ikke opp hjulet her. Men det er utrolig hvor mye mer du får lyst til å drikke et glass vann når det smaker og ser så nydelig ut."),
     ("p", "Ser du hva du gjorde nå? Du kuttet ingenting. Du la til noe som smaker godt. **Det er sånn jeg tror 2027 blir bedre.**"),
-    ("p", "I januar viser jeg deg hvordan du kan fortsette sånn – i hele måltider:"),
+    ("p", "I januar viser jeg deg hvordan du gjør det samme – på tallerkenen:"),
     ("parts", [("Lørdag 2. januar kl. 08.00", "En kort, gratis video. Den ligger ute til onsdag 6. januar."),
-               ("Tirsdag 5. januar kl. 19 · live på Zoom",
-                "Jeg svarer på spørsmålene dine og viser hvordan jeg forbereder ukas middager på én time, så januar kjennes lett, uten at maten blir kjedelig. Og helt til slutt deler jeg en oppskrift – bare med dere som er med live.")]),
+               ("Tirsdag 5. januar kl. 19 · Q&A + matprepp, live på Zoom",
+                "Jeg svarer på spørsmålene dine og viser deg hvordan jeg forbereder ukas middager – på én time. Én time på søndag – og resten av uka står middagen nesten klar når du kommer hjem. Og helt til slutt deler jeg en oppskrift – bare med dere som er med live.")]),
 ]
 
 E3_BODY = [
     ("p", "Hei {{ first_name }},"),
-    ("p", "Mange kjenner 1. januar-morgenen godt. Kroppen er tung, hodet er trøtt etter en lang kveld med festmat og bobler. Og samtidig kommer løftet: «Nå skal alt bort.»"),
-    ("p", "**Jeg tror ikke et bedre år begynner med et forbud.** Jeg tror det begynner med noen små, gode valg. Her er tre du kan ta med deg inn i morgendagen:"),
-    ("h", "1. Før festen: spis et ordentlig måltid"),
-    ("p", "Ikke gå sulten på fest. Spis et skikkelig måltid på ettermiddagen, med grønnsaker og litt protein – for eksempel ⟦en suppe med bønner⟧ eller ⟦en god salat med kikerter og egg⟧. Da er det lettere å nyte festmaten, i stedet for å spise alt som står fremme."),
-    ("h", "2. På festen: ett glass vann mellom glassene"),
-    ("p", "Og ta grønnsakene først når du forsyner deg. Ellers: kos deg. Du trenger ikke telle noe som helst."),
-    ("h", "3. 1. januar: start med en god frokost"),
-    ("p", "⟦Egg, stekte grønnsaker, god olivenolje og et godt brød⟧ – og gjerne et glass vann med sitron og rosmarin. La 2027 begynne med noe godt."),
-    ("p", "På lørdag viser jeg deg hva jeg gjør i stedet for å kutte:"),
+    ("p", "⟦Eva: en kort åpningsscene – lyset over åsene, en kopp pumpkin spice-kaffe, årets siste dager⟧"),
+    ("p", "Akkurat nå sitter mange og skriver lister over alt de skal kutte i januar. Jeg har lyst til å gi deg en annen liste."),
+    ("h", "Først: tre høydepunkter fra 2026"),
+    ("p", "Skriv ned tre høydepunkter fra året som har gått. Ikke tenk dem – skriv dem. Når de står på papiret, blir de plutselig ekte."),
+    ("h", "Så: Legg til-lista"),
+    ("p", "Lag en liste over det du vil ha MER av i 2027. Ikke det du skal slutte med. Det du vil legge til. Tre til fem ting holder."),
+    ("p", "Mer smak. Mer farge på tallerkenen. Mer tid ute i dagslys. Mer ro. Mer meg."),
+    ("p", "Det er ikke en restart fra scratch. Det er en restart der du tar med deg alt det gode – og legger til litt mer."),
+    ("h", "Min liste"),
+    ("p", "Jeg lager aldri nyttårsforsetter. I stedet velger jeg ett ord eller uttrykk for året. I 2023 var det «HER & NÅ». I 2025 var det «MEG SELV FØRST». Og i 2026: «Aldri mer ‹skal bare først›»."),
+    ("p", "⟦Eva: legg til-lista di for 2027, og ordet ditt for 2027⟧"),
+    ("p", "**Svar meg gjerne med én ting du vil legge til. Jeg leser alt.**"),
+    ("p", "På lørdag kommer videoen. Der viser jeg deg hvordan du legger til – på tallerkenen. Og på tirsdag viser jeg deg matpreppen som gjør at middagen nesten lager seg selv:"),
     ("parts", [("Lørdag 2. januar kl. 08.00", "Den gratis videoen. Den ligger ute til onsdag 6. januar."),
-               ("Tirsdag 5. januar kl. 19 · live på Zoom",
-                "Jeg svarer på spørsmålene dine og viser deg hvordan jeg forbereder ukas middager på én time. Og helt til slutt deler jeg en oppskrift – bare med dere som er med live.")]),
+               ("Tirsdag 5. januar kl. 19 · Q&A + matprepp, live på Zoom",
+                "Jeg svarer på spørsmålene dine og viser deg hvordan jeg forbereder ukas middager – på én time. Én time på søndag – og resten av uka står middagen nesten klar når du kommer hjem. Og helt til slutt deler jeg en oppskrift – bare med dere som er med live.")]),
 ]
 
 EMAILS = [
@@ -93,9 +99,9 @@ EMAILS = [
     },
     {
         "id": "E2", "send": "Søndag 27.12 kl. 10.00", "to": "Hele lista, unntatt kunder (påmeldte og ikke påmeldte)",
-        "subject": "Kjenner du deg litt tung nå?", "subject_b": "Det første gode valget for 2027",
-        "preview": "Ikke et forbud. Bare noe friskt som smaker godt.",
-        "hero": ("e2-hero.jpg", "Appelsin, kanel og rosmarin på et vinterbord"),
+        "subject": "Har du allerede bestemt hva du skal kutte?", "subject_b": "En detox er over før den har begynt å smake",
+        "preview": "En rosa mugge i kjøleskapet – og januar starter med noe som smaker godt",
+        "hero": ("e2-hero.jpg", "Appelsin, kanel og rosmarin på et vinterbord (byttes med Evas bilde av den rosa mugga)"),
         "body": E2_BODY + [
             ("button", "Ja, jeg blir med →"),
             ("sign", "God romjul,"),
@@ -104,13 +110,13 @@ EMAILS = [
     },
     {
         "id": "E3", "send": "Onsdag 30.12 kl. 10.00", "to": "Hele lista, unntatt kunder (påmeldte og ikke påmeldte)",
-        "subject": "Slik slipper du å starte 2027 tung og trøtt", "subject_b": "Et bedre år begynner ikke med et forbud",
-        "preview": "Tre små grep for nyttårsaften, og en god frokost 1. januar",
-        "hero": ("e3-hero.jpg", "En varm grønnsaksuppe i en dyp tallerken"),
+        "subject": "Hva legger du til i 2027?", "subject_b": "Jeg kutter ingenting i 2027",
+        "preview": "Alle skriver lister over hva de skal kutte. Her er en annen liste.",
+        "hero": ("e3-hero.jpg", "Eva i vintersol i Provence"),
         "body": E3_BODY + [
             ("button", "Meld meg på før videoen kommer →"),
             ("sign", "Godt nyttår!"),
-            ("ps", PS_NOT_REC + " Er du allerede påmeldt, kommer lenken til videoen rett i innboksen din lørdag morgen. Vil du at jeg skal svare på spørsmålet ditt tirsdag, kan du svare på denne e-posten."),
+            ("ps", PS_NOT_REC + " Er du allerede påmeldt, kommer lenken til videoen rett i innboksen din lørdag morgen. Vil du at jeg skal svare på spørsmålet ditt tirsdag, kan du skrive det i svaret ditt."),
         ],
     },
 ]

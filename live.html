@@ -104,7 +104,7 @@ text-align:center;padding:30px;font-size:24px;color:var(--slate);font-weight:600
 var URL_SHORT = "challenge.evaiprovence.no/januar-kurs";
 var QR = '<div class="qr"><img src="img/live-qr.svg" alt="QR-kode til kurssiden"><div class="url">' + URL_SHORT + '</div><div class="cap">Skann med mobilkameraet</div></div>';
 var QRMINI = QR.replace('class="qr"', 'class="qr mini"');
-var AGENDA = ["Spørsmålene deres", "Søndagstimen", "Tirsdagsmiddagen", "De to største spørsmålene", "Oppskriften"];
+var AGENDA = ["Spørsmålene deres", "Søndagstimen", "Fire glass, tre middager", "De to største spørsmålene", "Oppskriften"];
 
 // sec: index into AGENDA (agenda bar), html: slide body, note: Eva's talking notes (Norwegian).
 // In notes: [chat] lines are messages Eva pastes into the Zoom chat herself; ⟦…⟧ = to be filled or confirmed.
@@ -113,13 +113,13 @@ var S = [
  '<div class="title"><div class="t"><div class="kicker">Live med Eva · tirsdag 5. januar</div><h1>Et bedre 2027 –<br><em>uten å kutte noe</em></h1>'+
  '<p class="big" style="margin-top:26px">Spørsmål og svar · matprepp · en oppskrift bare for deg som er her</p></div>'+
  '<div class="photo"><img src="img/hero-kasse.jpg" alt=""></div></div>',
- note:'<p class="tm">18.55–19.02 · Før start</p><p class="do">Åpne rommet 18.55. Del skjermen med denne siden i fullskjerm. Ha kurssiden og oppskrift-PDF-en åpne i egne faner. Slå IKKE på opptak.</p><p>Hilse på dem som kommer inn: «Hei, så hyggelig at du er her! Skriv i chatten hvor du sitter – og hva du spiste til middag i dag.»</p><p class="do">Vent til ca. 19.02 før du går videre.</p>'},
+ note:'<p class="tm">18.55–19.02 · Før start</p><p class="do">Åpne rommet 18.55. Del skjermen med denne siden i fullskjerm. Ha kurssiden og oppskrift-PDF-en åpne i egne faner. Slå IKKE på opptak. Sett de fire glassene på benken i bildet fra starten, så folk blir nysgjerrige under spørsmålene.</p><p>Hilse på dem som kommer inn: «Hei, så hyggelig at du er her! Skriv i chatten hvor du sitter – og hva du spiste til middag i dag.»</p><p class="do">Vent til ca. 19.02 før du går videre.</p>'},
 
 {sec:-1, html:
  '<div class="pad"><div class="kicker">I kveld</div><h2>Kveldens plan</h2><ul class="list num">'+
- '<li>Svar på spørsmålene dere har sendt meg</li><li>Søndagstimen: slik forbereder jeg ukas middager</li><li>Tirsdagsmiddagen: fra kjøleskap til tallerken på 15 minutter</li>'+
+ '<li>Svar på spørsmålene dere har sendt meg</li><li>Søndagstimen: slik forbereder jeg ukas middager</li><li>Fire glass, tre middager: slik står middagen nesten klar resten av uka</li>'+
  '<li>De to spørsmålene flest av dere stilte</li><li><b>Helt til slutt:</b> en oppskrift – bare for deg som er her live</li></ul></div>',
- note:'<p class="tm">19.02 · 2 min · Åpne tre løkker</p><p>«I kveld svarer jeg på spørsmålene dere har sendt meg. Så viser jeg dere hvordan jeg forbereder ukas middager på én time – og hva som skjer på tirsdag, når det blir middag på femten minutter.»</p><p>«De to spørsmålene flest av dere stilte, sparer jeg til slutt. Underveis forteller jeg også hvordan du kan fortsette med meg i januar. Og helt til slutt får du en oppskrift som bare dere som er her live, får. Så bli med helt til slutten.»</p><p class="chat">Velkommen! Oppskriften deles helt til slutt – bare for deg som er her live.</p>'},
+ note:'<p class="tm">19.02 · 2 min · Åpne tre løkker</p><p>«I kveld svarer jeg på spørsmålene dere har sendt meg. Så viser jeg dere hvordan jeg forbereder ukas middager på én time – og hvordan fire glass blir til tre ulike middager resten av uka. Ser dere glassene her på benken? Dem kommer vi til.»</p><p>«De to spørsmålene flest av dere stilte, sparer jeg til slutt. Underveis forteller jeg også hvordan du kan fortsette med meg i januar. Og helt til slutt får du en oppskrift som bare dere som er her live, får. Så bli med helt til slutten.»</p><p class="chat">Velkommen! Oppskriften deles helt til slutt – bare for deg som er her live.</p>'},
 
 {sec:0, html:
  '<div class="pad"><div class="kicker">Dere spurte</div><h2>Dette lurer dere på</h2><div class="chips">'+
@@ -158,17 +158,17 @@ var S = [
 {sec:1, html:
  '<div class="pad" style="display:flex;flex-direction:column;justify-content:center"><div class="kicker">Det dere spør mest om</div><p class="quote">«Jeg har ikke <b>tid</b>.»</p>'+
  '<p class="big" style="margin-top:30px">Så nå viser jeg deg hva jeg gjør på søndag.</p></div>',
- note:'<p class="tm">19.23 · 30 sek · Overgang til demo</p><p>«Og det dere spør mest om, er tid. Så nå skal jeg vise dere hva jeg gjør på søndag – én time, og så er ukas middager nesten ferdige.»</p>'},
+ note:'<p class="tm">19.23 · 30 sek · Overgang til demo</p><p>«Og det dere spør mest om, er tid. Så nå skal jeg vise dere hva jeg gjør på søndag – én time på søndag – og resten av uka står middagen nesten klar når du kommer hjem.»</p>'},
 
 {sec:1, html:
- '<div class="split" style="padding:0 72px 64px"><div><div class="kicker">Søndagstimen</div><h1 style="font-size:66px">Slik forbereder jeg ukas middager <em>på én time</em></h1></div>'+
+ '<div class="split" style="padding:0 72px 64px"><div><div class="kicker">Søndagstimen</div><h1 style="font-size:66px">Slik forbereder jeg ukas middager <em>på én time</em></h1><p class="big" style="margin-top:24px">Søndag ettermiddag: radioen på, og ovnen dufter av hvitløk og rosmarin.</p></div>'+
  '<div style="height:560px"><div class="ph">⟦Foto: råvarene på benken⟧</div></div></div>',
- note:'<p class="tm">19.24 · 3 min · Demo del 1</p><p class="do">Du lager ikke maten live. Vis råvarene og bildene.</p><p>Gå gjennom råvarene: hvorfor du velger dem, og at alt finnes i en vanlig norsk butikk. ⟦Eva: råvareliste⟧</p>'},
+ note:'<p class="tm">19.24 · 3 min · Demo del 1</p><p class="do">Du lager ikke maten live. Vis råvarene og bildene.</p><p>«Ingen tørr kylling. Ingen brokkoli i plastboks. Bare glass med farger, olivenolje og sitron.»</p><p>Gå gjennom råvarene: hvorfor du velger dem, og at alt finnes i en vanlig norsk butikk. ⟦Eva: råvareliste⟧</p>'},
 
 {sec:1, html:
- '<div class="pad"><div class="kicker">Søndagstimen</div><h2>Én time, fire ting</h2><div class="grid4" style="height:420px">'+
- '<div class="ph" style="font-size:20px">⟦Steg 1 + foto⟧</div><div class="ph" style="font-size:20px">⟦Steg 2 + foto⟧</div><div class="ph" style="font-size:20px">⟦Steg 3 + foto⟧</div><div class="ph" style="font-size:20px">⟦Steg 4 + foto⟧</div></div></div>',
- note:'<p class="tm">19.27 · 4 min</p><p>Snakk gjennom hvert steg: hva du kutter, steker eller blander, og hvor lenge det tar. Vis gjerne hvordan du kutter på et bilde. ⟦Eva: de fire stegene⟧</p>'},
+ '<div class="pad"><div class="kicker">Søndagstimen</div><h2>Én time, fire glass</h2><div class="grid4" style="height:420px">'+
+ '<div class="ph" style="font-size:20px">Ovnsbakte grønnsaker i regnbuerader<br>⟦foto⟧</div><div class="ph" style="font-size:20px">Linsesalat med frisk vinaigrette<br>⟦foto⟧</div><div class="ph" style="font-size:20px">Knallrosa rødbethummus<br>⟦foto⟧</div><div class="ph" style="font-size:20px">Og noe søtt …<br>⟦foto, vises til slutt⟧</div></div></div>',
+ note:'<p class="tm">19.27 · 4 min</p><p>Gå gjennom de tre første glassene: brettet med ovnsbakte grønnsaker i regnbuerader, linsesalaten med vinaigrette, og rødbethummusen. Hummusen er wow-øyeblikket: løft glasset opp mot kamera.</p><p>Det fjerde glasset viser du ikke ennå: «Og det fjerde glasset? Det kommer helt til slutt i demoen.» ⟦Eva: mengder og rekkefølge i timen⟧</p>'},
 
 {sec:1, html:
  '<div class="split" style="padding:0 72px 64px"><div><div class="kicker">Planen for uka</div><h2>Ukemeny og handleliste</h2><p class="big">Jeg skriver den ut og henger den på kjøleskapet.</p></div>'+
@@ -179,17 +179,17 @@ var S = [
  '<div class="pad"><div class="kicker">Spørsmålet mange av dere stilte</div><h2 style="max-width:760px">«Hvordan får jeg det til <em>å vare</em>?»</h2>'+
  '<p class="big" style="max-width:780px">Ikke med viljestyrke. Med en plan for hver uke – så du slipper å finne ut av alt selv.</p>'+
  '<p class="big" style="max-width:780px;margin-top:18px"><b style="color:var(--ink)">MiddelhavsMagi:</b> ukemeny, handleliste, oppskrifter og video – i 12 måneder, med meg.<br><b style="color:var(--tomato)">5.997 kr</b> til onsdag kl. 23.59.</p></div>'+QR,
- note:'<p class="tm">19.33 · 2 min · OVERGANG A – kort, myk</p><p>«Nå er søndagen ferdig. Om litt viser jeg dere hva som skjer på tirsdag, når dette blir middag på femten minutter.»</p><p>«Men først svarer jeg på det mange av dere skrev: Hvordan får jeg det til å vare? Det ærlige svaret er: Du får det ikke til å vare med viljestyrke. Du får det til å vare når du har en plan for hver uke, så du slipper å finne ut av alt selv. Det er derfor jeg laget MiddelhavsMagi: ukemeny, handleliste, oppskrifter og video, i tolv måneder, med meg.»</p><p>«I kveld koster det 5.997 kroner, fram til i morgen kl. 23.59. Lenken ligger i chatten, og du kan skanne koden – for deg som allerede vet at du vil være med. Jeg forteller mer om litt.»</p><p class="chat">Kurset (5.997 kr til onsdag kl. 23.59): https://' + URL_SHORT + '</p><p><b>Rett tilbake:</b> «Nå – tirsdag.» Gå videre med en gang.</p>'},
+ note:'<p class="tm">19.33 · 2 min · OVERGANG A – kort, myk</p><p>«Nå er søndagen ferdig. Om litt viser jeg dere hvordan disse glassene blir til tre ulike middager.»</p><p>«Men først svarer jeg på det mange av dere skrev: Hvordan får jeg det til å vare? Det ærlige svaret er: Du får det ikke til å vare med viljestyrke. Du får det til å vare når du har en plan for hver uke, så du slipper å finne ut av alt selv. Det er derfor jeg laget MiddelhavsMagi: ukemeny, handleliste, oppskrifter og video, i tolv måneder, med meg.»</p><p>«I kveld koster det 5.997 kroner, fram til i morgen kl. 23.59. Lenken ligger i chatten, og du kan skanne koden – for deg som allerede vet at du vil være med. Jeg forteller mer om litt.»</p><p class="chat">Kurset (5.997 kr til onsdag kl. 23.59): https://' + URL_SHORT + '</p><p><b>Rett tilbake:</b> «Nå – fra glass til middag.» Gå videre med en gang.</p>'},
 
 {sec:2, html:
- '<div class="split" style="padding:0 72px 64px"><div><div class="kicker">Tirsdag kl. 17.30</div><h2>Middag på <em>15 minutter</em></h2><p class="big">Fra søndagstimen til tallerken.</p></div>'+
- '<div style="height:560px"><div class="ph">⟦Foto: middagen settes sammen⟧</div></div></div>',
- note:'<p class="tm">19.35 · 5 min · Demo del 2</p><p>Vis hvordan boksene fra søndag blir tirsdagsmiddag. Nevn gjerne de andre dagene kort. ⟦Eva: tirsdagsmiddagen + resten av uka⟧</p>'},
+ '<div class="split" style="padding:0 72px 64px"><div><div class="kicker">Klokka fem på en tirsdag</div><h2>Fire glass, <em>tre middager</em></h2><p class="big">Jeg åpner kjøleskapet – og der står søndagen og smiler til meg.</p></div>'+
+ '<div style="height:560px"><div class="ph">⟦Foto: de tre middagene⟧</div></div></div>',
+ note:'<p class="tm">19.35 · 5 min · Demo del 2</p><p>«Klokka fem på en tirsdag åpner jeg kjøleskapet – og der står søndagen og smiler til meg.»</p><p>Vis hvordan de samme glassene blir tre ulike, lette middager. Ikke si antall minutter; si «nesten klar». ⟦Eva: de tre middagene⟧</p><p>Så det fjerde glasset: blåbærbitene i mørk sjokolade. «Og vi avslutter med noe søtt. Selvfølgelig. Det er januar, og det er nå vi lever.»</p>'},
 
 {sec:2, html:
- '<div class="split" style="padding:0 72px 64px"><div><p class="quote" style="font-size:52px">Ingen kjedelige matbokser.<br>Ingen to middager.<br><b>Ingenting du måtte kutte.</b></p></div>'+
+ '<div class="split" style="padding:0 72px 64px"><div><p class="quote" style="font-size:52px">Ingen tørr kylling.<br>Ingen brokkoli i plastboks.<br><b>Ingenting du måtte kutte.</b></p></div>'+
  '<div style="height:560px"><div class="ph">⟦Foto: ferdig tallerken⟧<br>eller hold den ferdige tallerkenen opp mot kamera</div></div></div>',
- note:'<p class="tm">19.40 · 2 min · Toppen av kvelden</p><p class="do">Hold opp tallerkenen du laget på forhånd (som du har gjort før), eller vis bildet.</p><p>«Her. Femten minutter. Ingen kjedelige matbokser. Ingen to middager. Og ingenting du måtte kutte.»</p>'},
+ note:'<p class="tm">19.40 · 2 min · Toppen av kvelden</p><p class="do">Hold opp tallerkenen du laget på forhånd (som du har gjort før), eller vis bildet.</p><p>«Her. Én time på søndag – og kjenn den som en varm klem på tirsdag. Ingen tørr kylling. Ingen brokkoli i plastboks. Og ingenting du måtte kutte.»</p>'},
 
 {sec:3, html:
  '<div class="pad"><div class="kicker">Fem minutter, så de to største spørsmålene – og oppskriften</div><h2>Du har to valg</h2><div class="choice">'+
