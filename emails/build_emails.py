@@ -94,7 +94,7 @@ EMAILS = [
             ("button", "Ja, jeg blir med →"),
             ("p", "Når du melder deg på, kan du skrive spørsmålet ditt i skjemaet. Det er de spørsmålene jeg svarer på, så skriv gjerne det du faktisk lurer på."),
             ("sign", "Ha en fin førjulshelg,"),
-            ("ps", PS_NOT_REC + " Vil du ha svar på spørsmålet ditt, må du være med live tirsdag 5. januar kl. 19."),
+            ("ps", PS_NOT_REC + " Og svarene på spørsmålene får du der: tirsdag 5. januar kl. 19."),
         ],
     },
     {
