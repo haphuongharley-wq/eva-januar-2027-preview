@@ -79,7 +79,7 @@ E3_BODY = [
 
 EMAILS = [
     {
-        "id": "E1", "send": "Fredag 18.12 kl. 08.00", "to": "Hele lista, unntatt kunder",
+        "id": "E1", "send": "Søndag 20.12 kl. 08.00", "to": "Hele lista, unntatt kunder",
         "subject": "Hva kutter du først i januar?", "subject_b": "Et bedre 2027, uten å kutte alt",
         "preview": "En gratis video og en kveld live med meg, 5. januar",
         "hero": ("e1-hero.jpg", "Eva med en kasse ferske grønnsaker hjemme i Provence"),
@@ -101,7 +101,7 @@ EMAILS = [
         "id": "E2", "send": "Søndag 27.12 kl. 10.00", "to": "Hele lista, unntatt kunder (påmeldte og ikke påmeldte)",
         "subject": "Har du allerede bestemt hva du skal kutte?", "subject_b": "En detox er over før den har begynt å smake",
         "preview": "En rosa mugge i kjøleskapet – og januar starter med noe som smaker godt",
-        "hero": ("e2-hero.jpg", "Appelsin, kanel og rosmarin på et vinterbord (byttes med Evas bilde av den rosa mugga)"),
+        "hero": ("e2-hibiskus.jpg", "Rosa vinter-iste med hibiskus og blodappelsin i et høyt glass"),
         "body": E2_BODY + [
             ("button", "Ja, jeg blir med →"),
             ("sign", "God romjul,"),
@@ -119,6 +119,190 @@ EMAILS = [
             ("ps", PS_NOT_REC + " Er du allerede påmeldt, kommer lenken til videoen rett i innboksen din lørdag morgen. Vil du at jeg skal svare på spørsmålet ditt tirsdag, kan du skrive det i svaret ditt."),
         ],
     },
+]
+
+# ---- 2.–6. januar: video, live and sales (written 21.12, from Eva's 15.12 lines) ----
+SALES_URL = "https://challenge.evaiprovence.no/januar-kurs"
+ZOOM = "#zoom-lenke"  # ⟦Zoom-lenke⟧: Eva sends the Zoom link; replace before scheduling Q1, S1, S2
+PRICE = "**5.997 kr** (ordinær pris 9.997 kr) · Klarna: ⟦beløp⟧ per måned"
+PS_LIVE = PS_NOT_REC + " Har du et spørsmål du vil ha svar på, kan du bare svare på denne e-posten."
+COURSE = ["Over 100 oppskrifter, ukemenyer og handlelister",
+          "10 moduler med steg-for-steg-videoer",
+          "To livesendinger med meg hver måned",
+          "Samhold og oppfølging i en egen Facebook-gruppe",
+          "12 måneder sammen med meg"]
+LIVE_PART = ("Tirsdag 5. januar kl. 19 · Q&A + matprepp, live på Zoom",
+             "Jeg svarer på spørsmålene dine og viser deg hvordan jeg forbereder ukas middager – på én time. "
+             "Lenken kommer på e-post tirsdag morgen.")
+
+SALES = [
+    {
+        "id": "E4", "send": "Lørdag 2.1 kl. 10.00", "to": "Ikke påmeldt (hele lista unntatt kunder og påmeldte)",
+        "subject": "Videoen er ute i dag", "subject_b": "Det er ikke for sent å bli med",
+        "preview": "Se den gratis til onsdag – og bli med live tirsdag kl. 19",
+        "hero": ("e1-hero.jpg", "Eva med en kasse ferske grønnsaker hjemme i Provence"),
+        "body": [
+            ("p", "Hei {{ first_name }},"),
+            ("p", "Godt nytt år!"),
+            ("p", "I dag kom den nye videoen min: **«En ny start som varer»**. Den ligger ute til onsdag 6. januar."),
+            ("p", "Mange av dere har skrevet at januar blir lang og grå når alt skal bort. I videoen viser jeg deg det motsatte: "
+                  "hvorfor dietter sjelden varer, de fire smaksgrepene vi bruker i nesten hvert måltid her i Provence, og hvordan tallerkenen ser ut i praksis."),
+            ("p", "Og på tirsdag er jeg live. Søndag ettermiddag: radioen på, og ovnen dufter av hvitløk og rosmarin. "
+                  "En time senere har jeg gjort tirsdagen min en stor tjeneste. På spørretimen viser jeg deg hvordan."),
+            ("parts", [("Video: lørdag 2. til onsdag 6. januar", "Gratis. Du får lenken med en gang du melder deg på."), LIVE_PART]),
+            ("button", "Gi meg videoen →"),
+            ("sign", "Klem fra Provence,"),
+            ("ps", PS_NOT_REC + " Skriv spørsmålet ditt i skjemaet når du melder deg på, så svarer jeg på det tirsdag."),
+        ],
+    },
+    {
+        "id": "V1", "send": "Lørdag 2.1 kl. 08.00", "to": "Påmeldt",
+        "subject": "Videoen din er her", "subject_b": "En ny start som varer",
+        "preview": "Se den før tirsdag – da er jeg live kl. 19",
+        "hero": ("e1-hero.jpg", "Eva med en kasse ferske grønnsaker hjemme i Provence"),
+        "body": [
+            ("p", "Hei {{ first_name }},"),
+            ("p", "Godt nytt år! Her er videoen jeg lovet deg:"),
+            ("button", ("Se videoen nå →", SALES_URL)),
+            ("p", "Den heter **«En ny start som varer»**. Der viser jeg deg hvorfor dietter sjelden varer, de fire smaksgrepene vi bruker "
+                  "i nesten hvert måltid her i Provence, og hvordan tallerkenen ser ut i praksis. Den ligger ute til onsdag 6. januar."),
+            ("p", "Under videoen finner du også invitasjonen til MiddelhavsMagi, kurset der du får hele systemet. "
+                  "Fram til onsdag 6. januar kl. 23.59 er prisen 5.997 kr."),
+            ("parts", [LIVE_PART]),
+            ("p", "«Klokka fem på en tirsdag åpner jeg kjøleskapet – og der står søndagen og smiler til meg.» På tirsdag ser du hvordan."),
+            ("sign", "Klem fra Provence,"),
+            ("ps", PS_LIVE),
+        ],
+    },
+    {
+        "id": "V2", "send": "Søndag 3.1 kl. 10.00", "to": "Påmeldt, ikke kjøpt",
+        "subject": "Har du sett videoen?", "subject_b": "Det viktigste fra videoen, på to minutter",
+        "preview": "Og hvorfor jeg aldri stirrer tomt inn i kjøleskapet klokka fem",
+        "hero": ("q1-hero.jpg", "En stor gryte med linser, tomat og urter på bordet hjemme hos Eva"),
+        "body": [
+            ("p", "Hei {{ first_name }},"),
+            ("p", "Har du rukket å se videoen? Den ligger ute til onsdag. Har du ikke hatt tid ennå, får du det viktigste her."),
+            ("h", "1. Det står ikke på viljestyrken din"),
+            ("p", "Dietter varer sjelden fordi de handler om alt du skal slutte med. Når lysten er borte, er dietten også borte. "
+                  "Det som varer, er det som smaker godt."),
+            ("h", "2. Smaken gjør jobben"),
+            ("p", "Her i Provence bruker vi fire grep i nesten hvert måltid: krydder, syre, fett og struktur. "
+                  "Når maten smaker så godt, trenger du ikke tvinge deg selv. **Legg til, ikke kutt.**"),
+            ("h", "3. En plan gjør det lett"),
+            ("p", "Det jeg viser deg tirsdag, gjør jeg nesten hver uke. Det er derfor jeg aldri stirrer tomt inn i kjøleskapet klokka fem."),
+            ("button", ("Se videoen →", SALES_URL)),
+            ("p", "Har du et spørsmål til tirsdag? Svar på denne e-posten, så tar jeg det med."),
+            ("sign", "Ha en fin søndag,"),
+            ("ps", PS_NOT_REC),
+        ],
+    },
+    {
+        "id": "V3", "send": "Mandag 4.1 kl. 19.00", "to": "Påmeldt, ikke kjøpt",
+        "subject": "«Jeg har ikke tid»", "subject_b": "Tre ting mange skriver til meg",
+        "preview": "Og hva jeg svarer – før vi ses i morgen kl. 19",
+        "hero": ("e3-hero.jpg", "Eva i vintersol i Provence"),
+        "body": [
+            ("p", "Hei {{ first_name }},"),
+            ("p", "I morgen kveld er jeg live. Før det vil jeg svare på tre ting mange skriver til meg. Kanskje du kjenner deg igjen."),
+            ("h", "«Det finnes så mange råd. Jeg vet ikke hva jeg skal tro.»"),
+            ("p", "Jeg skjønner det godt. Det ene året er det fett som er farlig, det neste er det brød. I MiddelhavsMagi finnes det ingen "
+                  "forbudt-liste. Du lærer et kjøkken som har fungert rundt Middelhavet i generasjoner – og som du faktisk har lyst til å spise."),
+            ("h", "«Det er jeg som lager middag, og familien vil ha vanlig mat.»"),
+            ("p", "Middagene i kurset er vanlig mat. Bare med mer smak, mer farge og mer grønt. Du trenger ikke lage én middag til deg og én til resten."),
+            ("h", "«Jeg har ikke tid.»"),
+            ("p", "Det er dette jeg viser deg i morgen. Én time på søndag – og resten av uka står middagen nesten klar når du kommer hjem. "
+                  "Ingen tørr kylling. Ingen brokkoli i plastboks. Bare glass med farger, olivenolje og sitron."),
+            ("parts", [("I morgen, tirsdag kl. 19 · Q&A + matprepp, live på Zoom",
+                        "Lenken kommer på e-post i morgen tidlig. Og vi avslutter med noe søtt. Selvfølgelig. Det er januar, og det er nå vi lever.")]),
+            ("button", ("Se videoen før i morgen →", SALES_URL)),
+            ("sign", "Vi ses i morgen,"),
+            ("ps", PS_LIVE),
+        ],
+    },
+    {
+        "id": "Q1", "send": "Tirsdag 5.1 kl. 09.00", "to": "Påmeldt + kjøpere",
+        "subject": "I kveld kl. 19: Q&A + matprepp", "subject_b": "Her er lenken til i kveld",
+        "preview": "Ta med en kopp te – og spørsmålet ditt",
+        "hero": ("q1-hero.jpg", "⟦Evas bilde av en ferdig bolle eller et dekket bord⟧"),
+        "body": [
+            ("p", "Hei {{ first_name }},"),
+            ("p", "I kveld kl. 19 er jeg live på Zoom. Her er lenken:"),
+            ("button", ("Bli med live kl. 19 →", ZOOM)),
+            ("note", "⟦Zoom-lenke settes inn i knappen⟧"),
+            ("p", "Dette skjer i kveld:"),
+            ("list", ["Jeg svarer på spørsmålene dere har sendt meg.",
+                      "Jeg viser deg hvordan jeg forbereder ukas middager – på én time.",
+                      "Helt til slutt deler jeg en oppskrift – bare med dere som er med live."]),
+            ("p", "Gi deg selv én time på søndag – og kjenn den som en varm klem på tirsdag. I kveld ser du hvordan."),
+            ("p", "Kom gjerne noen minutter før sju, så rekker du å finne en god stol og en kopp te."),
+            ("sign", "Vi ses i kveld!"),
+            ("ps", PS_NOT_REC),
+        ],
+    },
+    {
+        "id": "Q2", "send": "Tirsdag 5.1 kl. 21.30", "to": "Påmeldt, ikke kjøpt",
+        "subject": "Dette var én søndag", "subject_b": "Takk for i kveld",
+        "preview": "Januartilbudet stenger i morgen kl. 23.59",
+        "hero": ("q1-hero.jpg", "En stor gryte med linser, tomat og urter på bordet hjemme hos Eva"),
+        "body": [
+            ("p", "Hei {{ first_name }},"),
+            ("p", "Takk til alle som var med i kveld – og til alle som sendte spørsmål. Rakk du det ikke, er det helt greit."),
+            ("p", "Det jeg viste i kveld, var én søndag: én time, noen glass i kjøleskapet, og middagen står nesten klar resten av uka."),
+            ("p", "**Dette var én søndag. I kurset får du hele systemet – så det blir måten du lager mat på, ikke bare i januar.**"),
+            ("h", "Dette får du i MiddelhavsMagi"),
+            ("list", COURSE),
+            ("note", PRICE + " · til i morgen, onsdag 6. januar, kl. 23.59"),
+            ("button", ("Bli med i MiddelhavsMagi →", SALES_URL)),
+            ("sign", "God natt fra Provence,"),
+            ("ps", "Har du et spørsmål før du bestemmer deg? Svar på denne e-posten, så svarer jeg deg i morgen."),
+        ],
+    },
+    {
+        "id": "C1", "send": "Onsdag 6.1 kl. 09.00", "to": "Påmeldt, ikke kjøpt",
+        "subject": "Siste dag: MiddelhavsMagi til 5.997 kr", "subject_b": "I kveld kl. 23.59 stenger jeg",
+        "preview": "Januartilbudet gjelder bare i dag",
+        "hero": ("e1-hero.jpg", "Eva med en kasse ferske grønnsaker hjemme i Provence"),
+        "body": [
+            ("p", "Hei {{ first_name }},"),
+            ("p", "I dag er siste dag. I kveld kl. 23.59 stenger januartilbudet på MiddelhavsMagi."),
+            ("p", "Har du sett videoen og tenkt «i år vil jeg gjøre det annerledes»? Da er dette en enkel måte å begynne på – med en plan, og med meg ved siden av deg i 12 måneder."),
+            ("h", "Kort oppsummert"),
+            ("list", COURSE[:4] + ["⟦Tilgang med en gang, med ukemenyen for uke 1⟧", "⟦Garanti: vilkår⟧"]),
+            ("note", PRICE + " · bare i dag, til kl. 23.59"),
+            ("button", ("Bli med før i kveld →", SALES_URL)),
+            ("p", "Legg til, ikke kutt. Det er hele januar i fire ord."),
+            ("sign", "Klem,"),
+            ("ps", "Lurer du på noe? Svar på denne e-posten, så svarer jeg så fort jeg kan i dag."),
+        ],
+    },
+    {
+        "id": "C2", "send": "Onsdag 6.1 kl. 20.00", "to": "Påmeldt, ikke kjøpt",
+        "subject": "Noen timer igjen", "subject_b": "Kl. 23.59 i kveld",
+        "preview": "Januartilbudet stenger om noen timer",
+        "hero": ("e3-hero.jpg", "Eva i vintersol i Provence"),
+        "body": [
+            ("p", "Hei {{ first_name }},"),
+            ("p", "Bare en rask hilsen: januartilbudet på MiddelhavsMagi stenger i kveld kl. 23.59. Etter det sender jeg ikke flere e-poster om det."),
+            ("p", "Tenk på en vanlig tirsdag i februar. Klokka er fem, og du åpner kjøleskapet. Står det noe der som smiler til deg?"),
+            ("p", "Vil du at svaret skal være ja, er dette tiden."),
+            ("note", PRICE + " · til kl. 23.59 i kveld"),
+            ("button", ("Ja, jeg blir med →", SALES_URL)),
+            ("sign", "Eva"),
+            ("ps", "Har du allerede meldt deg på kurset: tusen takk, og velkommen! Da kan du se bort fra denne."),
+        ],
+    },
+]
+
+# SMS: sender ID EvaProvence; only registered contacts with a phone number. «[lenke]» = short link.
+SMS = [
+    ("S1", "Tirsdag 5.1 kl. 18.00", "Påmeldt + kjøpere",
+     "Eva her. Om 1 time går jeg live: Q&A + matprepp kl. 19. Ta med spørsmålet ditt! Spørretimen tas ikke opp. [Zoom-lenke]"),
+    ("S2", "Tirsdag 5.1 kl. 19.00", "Påmeldt + kjøpere",
+     "Vi er live nå! Kom inn: [Zoom-lenke] Hilsen Eva"),
+    ("S3", "Onsdag 6.1 kl. 12.00", "Påmeldt, ikke kjøpt",
+     "Eva her. Siste dag: MiddelhavsMagi til 5.997 kr fram til kl. 23.59 i kveld. Les mer: [lenke]"),
+    ("S4", "Onsdag 6.1 kl. 21.00", "Påmeldt, ikke kjøpt",
+     "3 timer igjen: januartilbudet på MiddelhavsMagi stenger kl. 23.59. [lenke] Hilsen Eva"),
 ]
 
 P = f"margin:0 0 18px;font-family:{C['sans']};font-size:17px;line-height:1.65;color:{C['body']}"
@@ -152,8 +336,9 @@ def block(kind, val):
         return (f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" '
                 f'style="margin:4px 0 24px;background:{C["sky"]};border-radius:12px">{rows}</table>')
     if kind == "button":
+        val, url = val if isinstance(val, tuple) else (val, URL)
         return (f'<table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin:6px 0 26px"><tr>'
-                f'<td style="border-radius:10px;background:{C["tomato"]}"><a href="{URL}" style="display:inline-block;padding:16px 30px;'
+                f'<td style="border-radius:10px;background:{C["tomato"]}"><a href="{url}" style="display:inline-block;padding:16px 30px;'
                 f'font-family:{C["sans"]};font-size:17px;font-weight:bold;color:#ffffff;text-decoration:none;border-radius:10px">'
                 f'{html.escape(val)}</a></td></tr></table>')
     if kind == "note":
@@ -210,28 +395,44 @@ def head(title):
             f'<meta name="robots" content="noindex, nofollow"><title>{html.escape(title)}</title><style>{PAGE_CSS}</style></head><body>')
 
 
+def build(e):
+    frag = fragment(e)
+    (OUT / f"{e['id']}.kajabi.html").write_text(frag, encoding="utf-8")
+    page = (head(f"{e['id']} · {e['subject']}")
+            + '<div class="top"><a href="index.html">← Alle e-poster</a></div><div class="wrap"><div class="meta">'
+            + f"<div><strong>{e['id']}</strong> · {html.escape(e['send'])} · {html.escape(e['to'])}</div>"
+            + f"<div><strong>Emne:</strong> {html.escape(e['subject'])}</div><div><strong>Emne B:</strong> {html.escape(e['subject_b'])}</div>"
+            + f"<div><strong>Forhåndsvisning:</strong> {html.escape(e['preview'])}</div>"
+            + ('<div><span class="warn">Gult = Eva må bekrefte før sending.</span></div>' if "⟦" in frag else "")
+            + f'<button class="copy" type="button" data-copy>Kopier Kajabi-HTML</button><textarea id="kajabi-html" hidden>{html.escape(frag)}</textarea></div>'
+            + frag + f"</div><script>{COPY_JS}</script></body></html>")
+    (OUT / f"{e['id']}.html").write_text(page, encoding="utf-8")
+    return (f"<tr><td><a href=\"{e['id']}.html\">{e['id']}</a></td><td>{html.escape(e['send'])}</td>"
+            f"<td>{html.escape(e['to'])}</td><td>{html.escape(e['subject'])}</td></tr>")
+
+
+def table(rows):
+    return '<table class="list"><tr><th>#</th><th>Sendes</th><th>Mottakere</th><th>Emne / tekst</th></tr>' + "".join(rows) + "</table>"
+
+
 def main():
-    rows = []
-    for e in EMAILS:
-        frag = fragment(e)
-        (OUT / f"{e['id']}.kajabi.html").write_text(frag, encoding="utf-8")
-        page = (head(f"{e['id']} · {e['subject']}")
-                + '<div class="top"><a href="index.html">← Alle e-poster</a></div><div class="wrap"><div class="meta">'
-                + f"<div><strong>{e['id']}</strong> · {html.escape(e['send'])} · {html.escape(e['to'])}</div>"
-                + f"<div><strong>Emne:</strong> {html.escape(e['subject'])}</div><div><strong>Emne B:</strong> {html.escape(e['subject_b'])}</div>"
-                + f"<div><strong>Forhåndsvisning:</strong> {html.escape(e['preview'])}</div>"
-                + ('<div><span class="warn">Gult = Eva må bekrefte før sending.</span></div>' if "⟦" in frag else "")
-                + f'<button class="copy" type="button" data-copy>Kopier Kajabi-HTML</button><textarea id="kajabi-html" hidden>{html.escape(frag)}</textarea></div>'
-                + frag + f"</div><script>{COPY_JS}</script></body></html>")
-        (OUT / f"{e['id']}.html").write_text(page, encoding="utf-8")
-        rows.append(f"<tr><td><a href=\"{e['id']}.html\">{e['id']}</a></td><td>{html.escape(e['send'])}</td>"
-                    f"<td>{html.escape(e['to'])}</td><td>{html.escape(e['subject'])}</td></tr>")
-    index = (head("Invitasjoner januar 2027") + '<div class="top"><a href="../index.html">← Kampanjeplanen</a> &nbsp; <a href="../registrering.html">Påmeldingssiden →</a></div><div class="wrap">'
-             + "<h1>Invitasjoner januar 2027</h1><p>Klikk en e-post for forhåndsvisning. Hver side har en «Kopier Kajabi-HTML»-knapp: "
-             + "lim inn i en Custom Code-blokk i Kajabi. Alle tider er norsk tid. Samme e-post går til både påmeldte og ikke påmeldte.</p>"
-             + '<table class="list"><tr><th>#</th><th>Sendes</th><th>Mottakere</th><th>Emne</th></tr>' + "".join(rows) + "</table></div></body></html>")
+    inv = [build(e) for e in EMAILS]
+    sales = [build(e) for e in SALES]
+    sms = []
+    for sid, when, to, text in SMS:
+        n = len(text)
+        flag = "" if n <= 160 else ' <span class="warn">over 160 tegn</span>'
+        sms.append(f"<tr><td>{sid}</td><td>{html.escape(when)}</td><td>{html.escape(to)}</td>"
+                   f"<td>{html.escape(text)}<br><small>{n} tegn med plassholder{flag}</small></td></tr>")
+    index = (head("E-poster og SMS januar 2027") + '<div class="top"><a href="../index.html">← Kampanjeplanen</a> &nbsp; <a href="../registrering.html">Påmeldingssiden →</a> &nbsp; <a href="../video.html">Videosiden →</a></div><div class="wrap">'
+             + "<h1>E-poster og SMS januar 2027</h1><p>Klikk en e-post for forhåndsvisning. Hver side har en «Kopier Kajabi-HTML»-knapp. "
+             + "Alle tider er norsk tid. <span class=\"warn\">Gult</span> = venter på Eva.</p>"
+             + "<h2>Invitasjoner (20., 27. og 30. desember)</h2><p>Den endelige teksten er Evas versjon i Kajabi.</p>" + table(inv)
+             + "<h2>2.–6. januar: video, live og salg</h2>" + table(sales)
+             + "<h2>SMS</h2><p>Avsender EvaProvence. Bare påmeldte med telefonnummer. [lenke] = kort lenke til videosiden.</p>" + table(sms)
+             + "</div></body></html>")
     (OUT / "index.html").write_text(index, encoding="utf-8")
-    print("built", len(EMAILS), "emails")
+    print("built", len(EMAILS) + len(SALES), "emails,", len(SMS), "sms;", "sms lengths:", [len(t) for *_, t in SMS])
 
 
 if __name__ == "__main__":

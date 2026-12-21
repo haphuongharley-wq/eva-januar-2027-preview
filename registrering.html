@@ -300,6 +300,7 @@
           <div class="ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></div>
           <h2>Takk, nå er du påmeldt!</h2>
           <p>Lenken til videoen kommer på e-post lørdag 2. januar, og du kan se den helt til onsdag 6. januar. Hold av tirsdag 5. januar kl. 19 – lenken til spørretimen kommer også på e-post.</p>
+          <a class="btn" id="se-video" href="https://challenge.evaiprovence.no/januar-kurs" style="display:none;margin-top:6px">Se videoen nå &rarr;</a>
         </div>
       </div>
     </div>
@@ -490,6 +491,8 @@
         f.style.display = "none";
         var t = document.getElementById("takk");
         t.classList.add("show"); t.focus();
+        // From Sat 2 Jan 2027 08:00 Oslo (07:00 UTC, CET) the video is out: show a direct link. ?state=open previews it.
+        if(Date.now() >= Date.UTC(2027,0,2,7,0) || /[?&]state=open\b/.test(location.search)) document.getElementById("se-video").style.display = "";
       }, 500);
     });
 

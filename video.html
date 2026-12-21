@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<!-- Eva i Provence · Januar 2027 · Video- og salgsside (én side) for https://challenge.evaiprovence.no/januar-kurs
+     Tilstand etter norsk tid (Europe/Oslo): before (< lør 2.1 08.00), open (2.1 08.00 – ons 6.1 23.59), closed (fra 7.1).
+     ?state=before|open|closed for forhåndsvisning (forhåndsvisningslinja øverst fjernes før Kajabi).
+     Kajabi: lim inn i én Custom Code-blokk. Fyll inn VIDEO, ZOOM og CHECKOUT i skriptet nederst, last opp img/* og bytt bildestier.
+     Gult ⟦…⟧ = ikke bekreftet ennå; må fylles inn eller fjernes før publisering. -->
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>En ny start som varer | Eva i Provence</title>
+<meta name="description" content="Se Evas gratis video «En ny start som varer» 2.–6. januar, og bli med på live spørretime med matprepp tirsdag 5. januar kl. 19.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  /* Same palette and components as registrering.html */
+  :root{
+    --bg:#FBFAF7; --white:#fff; --sky:#DCE9F1; --sky-soft:#EEF4F8;
+    --slate:#4F6B7D; --ink:#22323D; --body:#36434C; --muted:#56646E; --hair:#E2E8EC;
+    --tomato:#C8473B; --tomato-deep:#A8382E; --tomato-soft:#FBEDEA;
+    --sans:'Hanken Grotesk',system-ui,-apple-system,sans-serif; --serif:'Cormorant Garamond',Georgia,serif;
+    --maxw:1080px; --r-sm:10px; --r:16px; --r-lg:20px;
+    --shadow-soft:0 8px 22px rgba(40,60,75,.07); --shadow-card:0 22px 54px rgba(34,50,61,.14);
+  }
+  *{box-sizing:border-box}
+  [hidden]{display:none!important}
+  html{scroll-behavior:smooth;scroll-padding-top:76px}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+  body{margin:0;font-family:var(--sans);color:var(--body);background:var(--bg);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  h1,h2,h3{font-family:var(--serif);color:var(--ink);line-height:1.1;margin:0;font-weight:700}
+  h1{font-size:clamp(38px,6.2vw,62px);letter-spacing:-.01em}
+  h2{font-size:clamp(28px,4.4vw,40px)}
+  h3{font-size:clamp(22px,2.8vw,28px)}
+  h1 em,h2 em{font-style:italic;color:var(--tomato)}
+  p{margin:0 0 14px}
+  img{max-width:100%;height:auto;display:block}
+  figure{margin:0}
+  a{color:var(--tomato-deep)}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 20px}
+  .narrow{max-width:760px}
+  .section{padding:clamp(52px,8vw,96px) 0}
+  .eyebrow{font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--tomato-deep);margin-bottom:10px}
+  .lede{font-family:var(--serif);font-size:clamp(21px,2.6vw,26px);font-style:italic;color:var(--slate);line-height:1.35}
+  .center{text-align:center}
+  .ph{background:#FFF1A8;color:var(--ink);border-radius:4px;padding:1px 5px;font-weight:600;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--tomato);color:#fff;font:inherit;font-weight:700;font-size:18px;line-height:1.2;
+       padding:17px 28px;border-radius:12px;border:0;cursor:pointer;text-decoration:none;min-height:56px;text-align:center;
+       box-shadow:0 6px 18px rgba(200,71,59,.26);transition:transform .15s ease,box-shadow .15s ease,background .15s ease}
+  .btn:hover{background:var(--tomato-deep);transform:translateY(-1px);box-shadow:0 10px 24px rgba(200,71,59,.32)}
+  .btn.ghost{background:#fff;color:var(--ink);border:2px solid var(--slate);box-shadow:none}
+  .btn.ghost:hover{background:var(--sky-soft)}
+  .btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--slate);outline-offset:3px}
+
+  /* Preview bar (remove in Kajabi) */
+  .preview-bar{position:sticky;top:0;z-index:60;background:var(--ink);color:#fff;font:600 12px/1.4 var(--sans);padding:6px 14px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:center}
+  .preview-bar a{color:#fff;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center;border-radius:999px;border:1px solid rgba(255,255,255,.3);text-decoration:none}
+  .preview-bar a[aria-current=true]{background:#fff;color:var(--ink)}
+
+  /* Top bar */
+  .topbar{background:#fff;border-bottom:1px solid var(--hair)}
+  .topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px;max-width:1200px}
+  .logo{font-family:var(--serif);font-weight:700;font-size:22px;color:var(--ink);text-decoration:none;display:inline-flex;align-items:center;gap:8px;line-height:1;min-height:44px}
+  .logo svg{width:18px;height:18px;stroke:var(--slate);fill:none;stroke-width:1.7}
+  .logo small{display:block;font-family:var(--sans);font-weight:700;font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:var(--tomato-deep);margin-top:3px}
+  .nav-cta{font-weight:700;font-size:15px;color:#fff;background:var(--tomato);text-decoration:none;border-radius:10px;padding:10px 20px;white-space:nowrap;min-height:44px;display:inline-flex;align-items:center}
+  .nav-cta:hover{background:var(--tomato-deep)}
+
+  /* Hero + video */
+  .hero{text-align:center;border-bottom:1px solid var(--hair);padding:clamp(28px,5vw,56px) 0 clamp(44px,7vw,80px);
+     background:radial-gradient(1100px 520px at 92% -12%, rgba(220,233,241,.95), transparent 64%),radial-gradient(760px 460px at -10% 110%, rgba(220,233,241,.7), transparent 62%),var(--bg)}
+  .badge{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:7px 12px;border-radius:8px;background:var(--sky);color:var(--ink)}
+  .badge .dot{width:8px;height:8px;border-radius:50%;background:var(--tomato)}
+  .hero h1{margin:16px auto 12px;max-width:16ch}
+  .hero .lede{max-width:640px;margin:0 auto 28px}
+  .video{position:relative;max-width:900px;margin:0 auto;aspect-ratio:16/9;border-radius:var(--r-lg);overflow:hidden;background:var(--ink);border:4px solid #fff;box-shadow:0 30px 60px -24px rgba(34,50,61,.45)}
+  .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .video>img{width:100%;height:100%;object-fit:cover;object-position:50% 55%}
+  .video .play{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;color:#fff;text-align:center;padding:20px;background:linear-gradient(180deg,rgba(34,50,61,.05) 30%,rgba(34,50,61,.6))}
+  .video .play.low{justify-content:flex-end;gap:10px;padding-bottom:clamp(14px,3vw,26px)}
+  .video .play strong{font-size:clamp(15px,2vw,18px);text-shadow:0 1px 6px rgba(0,0,0,.4)}
+  .video .circle{width:84px;height:84px;border-radius:50%;background:var(--tomato);display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 10px rgba(200,71,59,.3)}
+  .countdown{display:flex;gap:8px;justify-content:center}
+  .cd{min-width:66px;padding:10px 6px;border-radius:var(--r-sm);background:var(--slate);color:#fff;text-align:center}
+  .video .cd{background:rgba(34,50,61,.88);min-width:clamp(58px,12vw,84px)}
+  .cd b{display:block;font-family:var(--serif);font-size:clamp(28px,4vw,36px);line-height:1;font-weight:700}
+  .cd span{font-size:10px;letter-spacing:.16em;text-transform:uppercase;opacity:.85}
+  @media (max-width:599px){
+    .video:has(.play.low:not([hidden])){aspect-ratio:auto}
+    .video .play.low{position:static;background:var(--ink);padding:14px 10px 16px}
+    .video:has(.play.low:not([hidden]))>img{aspect-ratio:16/9;height:auto}
+  }
+  .after{max-width:640px;margin:28px auto 0}
+  .plan{list-style:none;margin:0 auto 22px;padding:0;display:grid;gap:10px;text-align:left}
+  .plan li{background:#fff;border:1px solid var(--hair);border-left:4px solid var(--tomato);border-radius:12px;padding:13px 18px;box-shadow:var(--shadow-soft);color:var(--ink)}
+  .plan b{display:block;font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--tomato-deep);margin-bottom:2px}
+
+  /* I videoen */
+  .inside{display:grid;grid-template-columns:1fr;gap:30px;align-items:center}
+  .list{list-style:none;margin:14px 0 0;padding:0}
+  .list li{position:relative;padding:10px 0 10px 32px;border-top:1px solid var(--hair)}
+  .list li:first-child{border-top:0}
+  .list li:before{content:"";position:absolute;left:2px;top:16px;width:18px;height:18px;background:no-repeat center/contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23C8473B' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E")}
+  .list strong{color:var(--ink)}
+  .grips{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+  .grip{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:1/1;background:var(--sky);box-shadow:var(--shadow-soft)}
+  .grip img{width:100%;height:100%;object-fit:cover}
+  .grip span{position:absolute;left:10px;bottom:10px;background:#fff;color:var(--ink);font-weight:700;font-size:15px;border-radius:30px;padding:6px 14px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+  .quote{font-family:var(--serif);font-style:italic;font-weight:600;font-size:clamp(22px,2.8vw,28px);color:var(--tomato-deep);line-height:1.3;margin:22px 0 0}
+
+  /* Offer */
+  .offer{background:var(--sky)}
+  .offer .head{text-align:center;max-width:680px;margin:0 auto 28px}
+  .stack{background:#fff;border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--shadow-card);max-width:720px;margin:0 auto}
+  .stack .top{display:grid;grid-template-columns:1fr;gap:0}
+  .stack .photo{aspect-ratio:16/9;overflow:hidden}
+  .stack .photo img{width:100%;height:100%;object-fit:cover}
+  .stack .body{padding:clamp(20px,4vw,32px)}
+  .stack h3{margin-bottom:4px}
+  .stack .sub{color:var(--muted);font-size:15px;margin-bottom:8px}
+  .price{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:center;gap:4px 14px;background:var(--tomato);color:#fff;padding:18px 20px;text-align:center}
+  .price .lbl{width:100%;font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;font-weight:700}
+  .price s{font-size:20px;opacity:.8}
+  .price b{font-family:var(--serif);font-size:clamp(40px,7vw,52px);line-height:1}
+  .buy{padding:clamp(20px,4vw,28px);text-align:center;display:grid;gap:14px;justify-items:center}
+  .deadline{font-weight:700;color:var(--ink)}
+  .buy .btn{width:100%;max-width:440px}
+  .pay-note{font-size:14px;color:var(--muted);margin:0;line-height:1.5}
+
+  /* Live Q&A card */
+  .live{display:grid;grid-template-columns:1fr;gap:0;background:#fff;border:1px solid var(--hair);border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--shadow-soft)}
+  .live .pic{aspect-ratio:3/2}
+  .live .pic img{width:100%;height:100%;object-fit:cover}
+  .live .txt{padding:clamp(22px,3.5vw,36px)}
+  .tag{display:inline-flex;font-size:12.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#fff;background:var(--tomato);border-radius:8px;padding:6px 12px;margin-bottom:12px}
+  .live h2{margin-bottom:12px}
+  .callout{background:var(--tomato-soft);border-left:4px solid var(--tomato);border-radius:12px;padding:14px 18px;margin:16px 0 20px;font-size:16px;color:var(--ink)}
+
+  /* FAQ */
+  .faq{max-width:780px;margin:22px auto 0}
+  details{background:#fff;border:1px solid var(--hair);border-radius:14px;margin-bottom:10px;box-shadow:var(--shadow-soft)}
+  summary{cursor:pointer;list-style:none;padding:17px 52px 17px 20px;font-weight:700;color:var(--ink);position:relative;min-height:56px;display:flex;align-items:center}
+  summary::-webkit-details-marker{display:none}
+  summary:after{content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);font-size:26px;font-weight:400;color:var(--tomato)}
+  details[open] summary:after{content:"\2212"}
+  details p{padding:0 20px 16px;margin:0}
+
+  .final{background:var(--sky);text-align:center}
+  .final h2{margin-bottom:10px}
+  .final .meta{font-size:15px;color:var(--ink);margin-top:14px;font-weight:600}
+  .closed{padding:clamp(40px,8vw,90px) 0}
+  .closed .eva{width:180px;height:180px;border-radius:50%;overflow:hidden;margin:0 auto 22px;border:4px solid #fff;box-shadow:var(--shadow-card)}
+  .closed .eva img{width:100%;height:100%;object-fit:cover}
+
+  footer{background:var(--sky);color:var(--body);padding:26px 20px;text-align:center;font-size:14px;border-top:1px solid #C9D9E3}
+  footer a{color:var(--tomato-deep);display:inline-block;padding:12px 4px}
+
+  @media (max-width:560px){
+    body{font-size:16.5px}
+    .wrap{padding:0 16px}
+    .logo{font-size:19px}
+    .nav-cta{font-size:14px;padding:8px 13px}
+    .cd{min-width:58px}
+    .grip span{font-size:13px;padding:5px 11px}
+    .video .circle{width:60px;height:60px}
+    .badge{font-size:11px}
+  }
+  @media (min-width:860px){
+    .inside{grid-template-columns:1.1fr .9fr;gap:48px}
+    .live{grid-template-columns:.9fr 1.1fr}
+    .live .pic{aspect-ratio:auto}
+  }
+</style>
+</head>
+<body>
+
+<nav class="preview-bar" aria-label="Forhåndsvisning av tilstand">Forhåndsvisning:
+  <a href="?state=before" data-state="before">Før 2.1 kl. 08</a><a href="?state=open" data-state="open">Åpen 2.–6.1</a><a href="?state=closed" data-state="closed">Stengt fra 7.1</a>
+</nav>
+
+<div class="topbar">
+  <div class="wrap">
+    <a class="logo" href="https://evaiprovence.no" aria-label="Eva i Provence">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22c6-2 9-7 9-13 0-2-.3-4-1-6-5 1-9 4-11 8-1.4 2.7-1.3 6 .5 8.5"/><path d="M12 22c-.5-5 1-9 4-12"/></svg>
+      <span>Eva i Provence<small>Middelhavsmagi</small></span>
+    </a>
+    <a class="nav-cta" href="#tilbud" data-state-show="open">Se tilbudet</a>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="wrap">
+    <div data-state-show="before open">
+      <span class="badge" data-state-show="before"><span class="dot"></span>Åpner lørdag 2. januar kl. 08.00</span>
+      <span class="badge" data-state-show="open"><span class="dot"></span>Gratis video · Ute til onsdag 6. januar</span>
+      <h1>En ny start <em>som varer</em></h1>
+      <p class="lede">Legg til, ikke kutt.</p>
+      <div class="video" data-video>
+        <!-- Kajabi: på «open» byttes dette med video-embed (VIDEO i skriptet). Før 2.1 vises bildet med nedtelling. -->
+        <img src="img/hero-kasse.jpg" alt="" aria-hidden="true">
+        <div class="play low" data-state-show="before">
+          <strong>Videoen åpner om</strong>
+          <div class="countdown" role="timer" aria-label="Tid igjen til videoen åpner" data-countdown="2027-01-02T08:00"><div class="cd"><b data-cd="d">0</b><span>dager</span></div><div class="cd"><b data-cd="h">00</b><span>timer</span></div><div class="cd"><b data-cd="m">00</b><span>min</span></div><div class="cd"><b data-cd="s">00</b><span>sek</span></div></div>
+        </div>
+        <div class="play" data-state-show="open">
+          <span class="circle" aria-hidden="true"><svg width="30" height="30" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="#fff"/></svg></span>
+          <strong><span class="ph">⟦VIDEO⟧</span></strong>
+        </div>
+      </div>
+
+      <div class="after" data-state-show="before">
+        <ul class="plan">
+          <li><b>Lørdag 2. januar kl. 08.00 · Videoen åpner</b>«En ny start som varer» ligger her, og lenken kommer på e-post. Du kan se den helt til onsdag 6. januar.</li>
+          <li><b>Tirsdag 5. januar kl. 19.00 · Live på Zoom</b>Spørretime og matprepp med meg. Lenken kommer på e-post.</li>
+        </ul>
+        <a class="btn ghost" href="data:text/calendar;charset=utf-8,BEGIN%3AVCALENDAR%0D%0AVERSION%3A2.0%0D%0APRODID%3A-%2F%2FEva%20i%20Provence%2F%2FNO%0D%0ABEGIN%3AVEVENT%0D%0AUID%3Aevas-video-20270102%40evaiprovence.no%0D%0ADTSTAMP%3A20261221T000000Z%0D%0ADTSTART%3A20270102T070000Z%0D%0ADTEND%3A20270102T073000Z%0D%0ASUMMARY%3AEvas%20video%3A%20En%20ny%20start%20som%20varer%0D%0ADESCRIPTION%3Ahttps%3A%2F%2Fchallenge.evaiprovence.no%2Fjanuar-kurs%0D%0AEND%3AVEVENT%0D%0ABEGIN%3AVEVENT%0D%0AUID%3Aevas-live-20270105%40evaiprovence.no%0D%0ADTSTAMP%3A20261221T000000Z%0D%0ADTSTART%3A20270105T180000Z%0D%0ADTEND%3A20270105T190000Z%0D%0ASUMMARY%3ALive%20med%20Eva%3A%20sp%C3%B8rretime%20og%20matprepp%0D%0ADESCRIPTION%3AZoom-lenken%20kommer%20p%C3%A5%20e-post.%0D%0AEND%3AVEVENT%0D%0AEND%3AVCALENDAR" download="eva-januar.ics">Legg til i kalenderen</a>
+      </div>
+
+      <div class="after" data-state-show="open">
+        <p>Vil du ha hele systemet? Tilbudet ligger rett under – til onsdag 6. januar kl. 23.59.</p>
+        <a class="btn" href="#tilbud">Se tilbudet ↓</a>
+      </div>
+    </div>
+
+    <div class="closed" data-state-show="closed">
+      <div class="eva"><img src="img/eva-smil.jpg" alt="Eva smiler ute i Provence"></div>
+      <h1>Takk for at du var med!</h1>
+      <p class="lede" style="max-width:600px;margin:0 auto 24px">Videoen og januar-tilbudet stengte onsdag 6. januar kl. 23.59. Jeg håper du fikk med deg noe du kan glede deg over på kjøkkenet – hele året.</p>
+      <a class="btn" href="https://evaiprovence.no">Gå til evaiprovence.no →</a>
+    </div>
+  </div>
+</header>
+
+<main data-state-show="open">
+  <section class="section">
+    <div class="wrap inside">
+      <div>
+        <div class="eyebrow">I videoen</div>
+        <h2>Det viktigste, samlet – akkurat når du trenger det</h2>
+        <ul class="list">
+          <li><strong>Hvorfor dietter sjelden varer,</strong> og hvorfor det ikke handler om viljestyrke.</li>
+          <li><strong>De fire smaksgrepene</strong> vi bruker i nesten hvert måltid her i Provence: krydder, syre, fett og struktur.</li>
+          <li><strong>Slik ser tallerkenen ut i praksis</strong> – og hvorfor det handler om å legge til, ikke kutte.</li>
+        </ul>
+        <p class="quote">«Én time på søndag – og resten av uka står middagen nesten klar når du kommer hjem.»</p>
+      </div>
+      <div class="grips" aria-label="De fire smaksgrepene">
+        <figure class="grip"><img src="img/grep-krydder.jpg" alt="En bukett ferske urter: rosmarin, timian, oregano og laurbær" loading="lazy"><span>Krydder</span></figure>
+        <figure class="grip"><img src="img/grep-syre.jpg" alt="Panert fisk med grillet sitron, tomatsalat og hummus" loading="lazy"><span>Syre</span></figure>
+        <figure class="grip"><img src="img/grep-fett.jpg" alt="Laks med avokado, bulgur, gulrot og koriander" loading="lazy"><span>Fett</span></figure>
+        <figure class="grip"><img src="img/grep-struktur.jpg" alt="Pasta i gresskarsaus med sprø gulrot, pinjekjerner og salvie" loading="lazy"><span>Struktur</span></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section offer" id="tilbud">
+    <div class="wrap">
+      <div class="head">
+        <div class="eyebrow">Januar-tilbudet · 2.–6. januar</div>
+        <h2>Gjør det til <em>måten du lager mat på</em></h2>
+        <p class="lede" style="margin-top:12px">«Dette var én søndag. I kurset får du hele systemet – så det blir måten du lager mat på, ikke bare i januar.»</p>
+      </div>
+      <div class="stack">
+        <div class="photo"><img src="img/linsegryte.jpg" alt="En gryte med linser, tomat og urter" loading="lazy"></div>
+        <div class="body">
+          <h3>Fra MiddagsMas til MiddelhavsMagi</h3>
+          <p class="sub">Hele kurset · 12 måneder</p>
+          <ul class="list">
+            <li><strong>Over 100 oppskrifter,</strong> med ukemenyer og ferdige handlelister.</li>
+            <li><strong>10 moduler</strong> med steg-for-steg-videoer.</li>
+            <li><strong>To livesendinger med meg</strong> hver måned.</li>
+            <li><strong>En privat Facebook-gruppe</strong> der vi deler underveis.</li>
+            <li><span class="ph">⟦Tilgang med en gang – og kan man starte på ukemenyen for uke 1 med en gang? Eva bekrefter⟧</span></li>
+          </ul>
+        </div>
+        <div class="price"><span class="lbl">Januar-pris · Samme pris alle dager 2.–6. januar</span><s>9.997 kr</s><b>5.997 kr</b></div>
+        <div class="buy">
+          <div class="deadline">Tilbudet stenger onsdag 6. januar kl. 23.59.</div>
+          <div class="countdown" role="timer" aria-label="Tid igjen til tilbudet stenger" data-countdown="2027-01-06T23:59"><div class="cd"><b data-cd="d">0</b><span>dager</span></div><div class="cd"><b data-cd="h">00</b><span>timer</span></div><div class="cd"><b data-cd="m">00</b><span>min</span></div><div class="cd"><b data-cd="s">00</b><span>sek</span></div></div>
+          <a class="btn" href="#tilbud" data-buy>Ja, jeg vil bli med i MiddelhavsMagi →</a>
+          <p class="pay-note">Vipps · Klarna · kort<br>Del opp med Klarna: <span class="ph">⟦fra … kr/mnd – sjekk i Edpay⟧</span><br><span class="ph">⟦Garanti: vilkår – Eva bekrefter⟧</span></p>
+          <p class="pay-note"><span class="ph">⟦Kassalenke: Kajabi eller Edpay?⟧</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" data-live-card>
+    <div class="wrap">
+      <div class="live">
+        <div class="pic"><img src="img/matprepp.jpg" alt="En stor gryte med linser, tomat og urter på bordet hjemme hos Eva" loading="lazy"></div>
+        <div class="txt">
+          <span class="tag">Live på Zoom · Tirsdag 5. januar kl. 19.00</span>
+          <h2>Spørretime + matprepp med meg</h2>
+          <p>Jeg svarer på spørsmålene dine – og viser deg hvordan jeg forbereder uka.</p>
+          <p class="quote" style="margin-top:0;font-size:clamp(20px,2.4vw,24px)">«Én time på søndag – og resten av uka står middagen nesten klar når du kommer hjem.»</p>
+          <p class="callout"><strong>Spørretimen tas ikke opp.</strong> Vil du ha svar på spørsmålet ditt, må du være med live.</p>
+          <a class="btn ghost" href="#" data-zoom>Bli med på Zoom →</a>
+          <p class="pay-note" style="margin-top:10px"><span class="ph">⟦Zoom-lenke⟧</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="wrap">
+      <div class="center">
+        <div class="eyebrow">Spørsmål og svar</div>
+        <h2>Lurer du på noe?</h2>
+      </div>
+      <div class="faq">
+        <details><summary>Hva koster kurset?</summary><p>5.997 kr hvis du blir med senest onsdag 6. januar kl. 23.59. Vanlig pris er 9.997 kr. Prisen er den samme alle dagene fra 2. til 6. januar.</p></details>
+        <details><summary>Hva får jeg?</summary><p>12 måneder med MiddelhavsMagi: over 100 oppskrifter, ukemenyer og handlelister, 10 moduler med steg-for-steg-videoer, to livesendinger med meg hver måned og en privat Facebook-gruppe.</p></details>
+        <details><summary>Er dette en diett?</summary><p>Nei. Legg til, ikke kutt. Du lærer å lage god mat du gleder deg til – ingen forbud, ingenting å telle.</p></details>
+        <details><summary>Når kan jeg begynne?</summary><p><span class="ph">⟦Tilgang med en gang? Ukemenyen for uke 1 klar med en gang? Eva bekrefter⟧</span></p></details>
+        <details><summary>Kan jeg dele opp betalingen?</summary><p>Ja. Du kan betale med Vipps, Klarna eller kort. Med Klarna: <span class="ph">⟦fra … kr/mnd – sjekk i Edpay⟧</span></p></details>
+        <details><summary>Hva hvis kurset ikke passer for meg?</summary><p><span class="ph">⟦Garantivilkår – Eva bekrefter⟧</span></p></details>
+        <details><summary>Hva skjer etter 12 måneder?</summary><p><span class="ph">⟦Hva skjer etter 12 måneder – Eva bekrefter⟧</span></p></details>
+        <details><summary>Blir spørretimen tatt opp?</summary><p>Nei. Vil du ha svar på spørsmålet ditt og se hvordan jeg forbereder uka, må du være med live tirsdag 5. januar kl. 19 på Zoom.</p></details>
+        <details><summary>Hvor lenge kan jeg se videoen?</summary><p>Helt til onsdag 6. januar kl. 23.59.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section final">
+    <div class="wrap">
+      <h2>En ny start <em>som varer</em></h2>
+      <p class="lede" style="margin:10px auto 24px;max-width:600px">Legg til, ikke kutt – så det blir måten du lager mat på, ikke bare i januar.</p>
+      <a class="btn" href="#tilbud" data-buy>Ja, jeg vil bli med for 5.997 kr →</a>
+      <p class="meta">Vanlig pris 9.997 kr · Tilbudet stenger onsdag 6. januar kl. 23.59</p>
+    </div>
+  </section>
+</main>
+
+<footer>© 2027 Eva i Provence · Saint Jeannet, France · <a href="mailto:eva@evaiprovence.no">eva@evaiprovence.no</a></footer>
+
+<script>
+(function(){
+  // Fyll inn før publisering. Tomme verdier = forhåndsvisning med bilde og gule plassholdere.
+  var VIDEO='';      // ⟦VIDEO⟧ Wistia/Kajabi embed-URL, f.eks. https://fast.wistia.net/embed/iframe/XXXX?seo=false
+  var ZOOM='';       // ⟦Zoom-lenke⟧
+  var CHECKOUT='';   // ⟦Kajabi- eller Edpay-lenke⟧ til 5.997 kr
+
+  // Oslo-tid → UTC (samme logikk som Black Friday-sidene).
+  function osloOffset(ms){
+    var p={};new Intl.DateTimeFormat('en-US',{timeZone:'Europe/Oslo',hourCycle:'h23',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',second:'2-digit'})
+      .formatToParts(new Date(ms)).forEach(function(x){p[x.type]=+x.value;});
+    return Date.UTC(p.year,p.month-1,p.day,p.hour,p.minute,p.second)-ms;
+  }
+  function osloToUtc(s){
+    var m=s.match(/(\d+)-(\d+)-(\d+)T(\d+):(\d+)/),g=Date.UTC(+m[1],m[2]-1,+m[3],+m[4],+m[5]);
+    return g-osloOffset(g-osloOffset(g));
+  }
+  var STATES=[{name:'before'},{name:'open',from:'2027-01-02T08:00'},{name:'closed',from:'2027-01-07T00:00'}];
+  var preview=new URLSearchParams(location.search).get('state'),state;
+  if(STATES.some(function(s){return s.name===preview;}))state=preview;
+  else{preview=null;state='before';STATES.forEach(function(s){if(s.from&&Date.now()>=osloToUtc(s.from))state=s.name;});}
+
+  document.documentElement.setAttribute('data-state',state);
+  document.querySelectorAll('[data-state-show]').forEach(function(el){el.hidden=el.getAttribute('data-state-show').split(' ').indexOf(state)<0;});
+  document.querySelectorAll('.preview-bar a').forEach(function(a){a.setAttribute('aria-current',a.getAttribute('data-state')===state?'true':'false');});
+
+  if(CHECKOUT)document.querySelectorAll('[data-buy]').forEach(function(a){a.href=CHECKOUT;});
+  if(ZOOM)document.querySelector('[data-zoom]').href=ZOOM;
+  // Live-kortet tas bort etter spørretimen (tirsdag kl. 21), så det ikke står en passert dato.
+  if(!preview&&Date.now()>=osloToUtc('2027-01-05T21:00'))document.querySelector('[data-live-card]').hidden=true;
+
+  if(state==='open'&&VIDEO){
+    var box=document.querySelector('[data-video]'),still=box.querySelector('img').src;
+    box.innerHTML='<iframe src="'+VIDEO+(VIDEO.indexOf('?')<0?'?':'&')+'stillUrl='+encodeURIComponent(still)+'" title="Evas video: En ny start som varer" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>';
+  }
+
+  function p(n){return(n<10?'0':'')+n;}
+  document.querySelectorAll('[data-countdown]').forEach(function(el){
+    if(el.closest('[hidden]'))return;
+    var at=el.getAttribute('data-countdown'),target=osloToUtc(at)+(at.slice(-5)==='23:59'?59000:0);
+    function tick(){
+      var t=Math.max(0,target-Date.now());
+      if(preview&&(t===0||t>5*864e5))t=((state==='open'?2*24+4:1*24+9)*3600+17*60+42)*1000; // stable demo value in previews
+      var s=Math.floor(t/1000),h=Math.floor(s/3600);
+      el.querySelector('[data-cd=d]').textContent=Math.floor(h/24);
+      el.querySelector('[data-cd=h]').textContent=p(h%24);
+      el.querySelector('[data-cd=m]').textContent=p(Math.floor(s%3600/60));
+      el.querySelector('[data-cd=s]').textContent=p(s%60);
+    }
+    tick();setInterval(tick,1000);
+  });
+})();
+</script>
+</body>
+</html>
