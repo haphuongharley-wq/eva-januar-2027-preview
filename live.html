@@ -100,8 +100,8 @@ text-align:center;padding:30px;font-size:24px;color:var(--slate);font-weight:600
 <div class="nav" id="nav">← → bla · F fullskjerm · <a href="?notes" style="color:inherit">manus</a></div>
 
 <script>
-// Course sales page. Not built yet: when the January sales page exists, change URL and regenerate img/live-qr.svg.
-var URL_SHORT = "challenge.evaiprovence.no/januar-kurs";
+// Course link + QR: the January checkout page (Kajabi landing page /januar-kasse). If the URL changes, regenerate img/live-qr.svg (npm qrcode, margin 1, dark #22323D).
+var URL_SHORT = "challenge.evaiprovence.no/januar-kasse";
 var QR = '<div class="qr"><img src="img/live-qr.svg" alt="QR-kode til kurssiden"><div class="url">' + URL_SHORT + '</div><div class="cap">Skann med mobilkameraet</div></div>';
 var QRMINI = QR.replace('class="qr"', 'class="qr mini"');
 var AGENDA = ["Spørsmålene deres", "Søndagstimen", "Fire glass, tre middager", "De to største spørsmålene", "Oppskriften"];

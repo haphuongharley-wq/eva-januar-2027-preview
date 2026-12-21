@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<!-- Eva i Provence · Januar 2027 · Kasse (kort betalingsside) for https://challenge.evaiprovence.no/januar-kasse
+     Deles i chatten og som QR-kode på live-spørretimen tirsdag 5. januar kl. 19.00.
+     Tilstand etter norsk tid (Europe/Oslo): before (< lør 2.1 08.00), open (2.1 08.00 – ons 6.1 23.59), closed (fra 7.1).
+     ?state=before|open|closed for forhåndsvisning (forhåndsvisningslinja øverst fjernes før Kajabi).
+     Kajabi: lim inn i én Custom Code-blokk. Fyll inn EDPAY_OFFER i skriptet nederst, last opp img/linsegryte.jpg og bytt bildestien.
+     Gult ⟦…⟧ = ikke bekreftet ennå; må fylles inn eller fjernes før publisering. -->
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Januar-tilbudet: MiddelhavsMagi | Eva i Provence</title>
+<meta name="description" content="Bli med i MiddelhavsMagi for 5.997 kr (vanlig pris 9.997 kr). Tilbudet gjelder til onsdag 6. januar kl. 23.59.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  /* Same palette and components as registrering.html / video.html */
+  :root{
+    --bg:#FBFAF7; --white:#fff; --sky:#DCE9F1; --sky-soft:#EEF4F8;
+    --slate:#4F6B7D; --ink:#22323D; --body:#36434C; --muted:#56646E; --hair:#E2E8EC;
+    --tomato:#C8473B; --tomato-deep:#A8382E; --tomato-soft:#FBEDEA;
+    --sans:'Hanken Grotesk',system-ui,-apple-system,sans-serif; --serif:'Cormorant Garamond',Georgia,serif;
+    --r-sm:10px; --r:16px; --r-lg:20px;
+    --shadow-soft:0 8px 22px rgba(40,60,75,.07); --shadow-card:0 22px 54px rgba(34,50,61,.14);
+  }
+  *{box-sizing:border-box}
+  [hidden]{display:none!important}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+  body{margin:0;font-family:var(--sans);color:var(--body);background:var(--bg);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  h1,h2,h3{font-family:var(--serif);color:var(--ink);line-height:1.1;margin:0;font-weight:700}
+  h1{font-size:clamp(34px,5.6vw,56px);letter-spacing:-.01em}
+  h2{font-size:clamp(28px,4.2vw,38px)}
+  h1 em,h2 em{font-style:italic;color:var(--tomato)}
+  p{margin:0 0 14px}
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--tomato-deep)}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+  .section{padding:clamp(44px,7vw,80px) 0}
+  .eyebrow{font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--tomato-deep);margin-bottom:8px}
+  .lede{font-family:var(--serif);font-size:clamp(20px,2.4vw,24px);font-style:italic;color:var(--slate);line-height:1.35}
+  .center{text-align:center}
+  .ph{background:#FFF1A8;color:var(--ink);border-radius:4px;padding:1px 5px;font-weight:600;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--tomato);color:#fff;font:inherit;font-weight:700;font-size:18px;line-height:1.2;
+       padding:17px 28px;border-radius:12px;border:0;text-decoration:none;min-height:56px;text-align:center;box-shadow:0 6px 18px rgba(200,71,59,.26)}
+  .btn:hover{background:var(--tomato-deep)}
+  a:focus-visible,summary:focus-visible{outline:3px solid var(--slate);outline-offset:3px}
+
+  /* Preview bar (remove in Kajabi) */
+  .preview-bar{position:sticky;top:0;z-index:60;background:var(--ink);color:#fff;font:600 12px/1.4 var(--sans);padding:6px 14px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:center}
+  .preview-bar a{color:#fff;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center;border-radius:999px;border:1px solid rgba(255,255,255,.3);text-decoration:none}
+  .preview-bar a[aria-current=true]{background:#fff;color:var(--ink)}
+
+  /* Top bar */
+  .topbar{background:#fff;border-bottom:1px solid var(--hair)}
+  .topbar .wrap{display:flex;align-items:center;justify-content:center;padding-top:8px;padding-bottom:8px}
+  .logo{font-family:var(--serif);font-weight:700;font-size:21px;color:var(--ink);text-decoration:none;display:inline-flex;align-items:center;gap:8px;line-height:1;min-height:44px}
+  .logo svg{width:18px;height:18px;stroke:var(--slate);fill:none;stroke-width:1.7}
+  .logo small{display:block;font-family:var(--sans);font-weight:700;font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:var(--tomato-deep);margin-top:3px}
+
+  /* Hero + checkout */
+  .hero{padding:clamp(20px,4vw,48px) 0 clamp(40px,6vw,72px);
+     background:radial-gradient(1100px 520px at 92% -12%, rgba(220,233,241,.95), transparent 64%),radial-gradient(760px 460px at -10% 110%, rgba(220,233,241,.7), transparent 62%),var(--bg)}
+  .intro{text-align:center;max-width:680px;margin:0 auto 20px}
+  .intro h1{margin:0 0 6px}
+  .intro .lede{margin:0}
+  .co-grid{display:grid;grid-template-columns:1fr;gap:22px;max-width:520px;margin:0 auto}
+  .card{background:#fff;border:1px solid var(--hair);border-radius:var(--r-lg);box-shadow:var(--shadow-card);overflow:hidden}
+
+  .order{display:flex;gap:14px;align-items:center;padding:16px 18px;border-bottom:1px solid var(--hair)}
+  .order img{width:64px;height:64px;border-radius:12px;object-fit:cover;flex:none}
+  .order b{display:block;color:var(--ink);font-size:16px;line-height:1.3}
+  .order span{font-size:14px;color:var(--muted)}
+
+  .price{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:center;gap:2px 14px;background:var(--tomato);color:#fff;padding:14px 18px;text-align:center}
+  .price .lbl{width:100%;font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;font-weight:700}
+  .price s{font-size:19px;opacity:.85}
+  .price b{font-family:var(--serif);font-size:clamp(40px,7vw,50px);line-height:1}
+
+  .pay{padding:16px 18px 20px;display:grid;gap:12px}
+  .deadline{font-weight:700;color:var(--ink);text-align:center;font-size:16px;line-height:1.4}
+  .countdown{display:flex;gap:8px;justify-content:center}
+  .cd{min-width:62px;padding:8px 6px;border-radius:var(--r-sm);background:var(--slate);color:#fff;text-align:center}
+  .cd b{display:block;font-family:var(--serif);font-size:30px;line-height:1;font-weight:700}
+  .cd span{font-size:10px;letter-spacing:.16em;text-transform:uppercase;opacity:.85}
+  .pay-stack{display:grid;gap:10px}
+  .pay-btn{display:flex;align-items:center;justify-content:center;width:100%;min-height:56px;border-radius:12px;text-decoration:none;font-weight:700;font-size:17px;border:1px solid transparent;transition:filter .15s ease}
+  .pay-btn:hover{filter:brightness(.95)}
+  .pay-btn:active{transform:translateY(1px)}
+  .pay-vipps{background:#FF5B24;color:#fff}
+  .pay-klarna{background:#FFB3C7;color:#17120B}
+  .pay-card{background:var(--ink);color:#fff}
+  .missing{margin:0;font-size:14px;text-align:center}
+  .pay-note{font-size:14px;color:var(--muted);margin:0;text-align:center;line-height:1.5}
+  .trust{display:flex;flex-wrap:wrap;gap:4px 16px;justify-content:center;font-size:13.5px;color:var(--muted)}
+
+  .brief{padding:4px 2px}
+  .brief h2{font-size:clamp(26px,3.6vw,32px);margin-bottom:6px}
+  .list{list-style:none;margin:8px 0 0;padding:0}
+  .list li{position:relative;padding:9px 0 9px 30px;border-top:1px solid var(--hair)}
+  .list li:first-child{border-top:0}
+  .list li:before{content:"";position:absolute;left:2px;top:15px;width:18px;height:18px;background:no-repeat center/contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23C8473B' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E")}
+  .list strong{color:var(--ink)}
+
+  /* FAQ */
+  .faq{max-width:760px;margin:22px auto 0}
+  details{background:#fff;border:1px solid var(--hair);border-radius:14px;margin-bottom:10px;box-shadow:var(--shadow-soft)}
+  summary{cursor:pointer;list-style:none;padding:16px 52px 16px 20px;font-weight:700;color:var(--ink);position:relative;min-height:56px;display:flex;align-items:center}
+  summary::-webkit-details-marker{display:none}
+  summary:after{content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);font-size:26px;font-weight:400;color:var(--tomato)}
+  details[open] summary:after{content:"\2212"}
+  details p{padding:0 20px 16px;margin:0}
+
+  .final{background:var(--sky)}
+  .final .card{max-width:520px;margin:20px auto 0}
+
+  .msg{text-align:center;max-width:620px;margin:0 auto;padding:clamp(24px,6vw,60px) 0}
+  .msg .eva{width:160px;height:160px;border-radius:50%;overflow:hidden;margin:0 auto 22px;border:4px solid #fff;box-shadow:var(--shadow-card)}
+  .msg .eva img{width:100%;height:100%;object-fit:cover}
+  .msg h1{margin-bottom:12px}
+  .msg .lede{margin:0 auto 24px}
+
+  footer{background:var(--sky);color:var(--body);padding:22px 20px;text-align:center;font-size:14px;border-top:1px solid #C9D9E3}
+  footer p{margin:0 0 4px}
+  footer a{color:var(--tomato-deep);display:inline-block;padding:10px 4px}
+
+  @media (max-width:560px){
+    body{font-size:16.5px}
+    .wrap{padding:0 14px}
+    .logo{font-size:19px}
+    .cd{min-width:56px}
+  }
+  @media (min-width:900px){
+    .co-grid{grid-template-columns:1fr 460px;max-width:none;gap:40px;align-items:start}
+    .co-grid .card{grid-column:2;grid-row:1;position:sticky;top:20px}
+    .co-grid .brief{grid-column:1;grid-row:1;padding-top:12px}
+  }
+</style>
+</head>
+<body>
+
+<nav class="preview-bar" aria-label="Forhåndsvisning av tilstand">Forhåndsvisning:
+  <a href="?state=before" data-state="before">Før 2.1 kl. 08</a><a href="?state=open" data-state="open">Åpen 2.–6.1</a><a href="?state=closed" data-state="closed">Stengt fra 7.1</a>
+</nav>
+
+<div class="topbar">
+  <div class="wrap">
+    <a class="logo" href="https://evaiprovence.no" aria-label="Eva i Provence">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22c6-2 9-7 9-13 0-2-.3-4-1-6-5 1-9 4-11 8-1.4 2.7-1.3 6 .5 8.5"/><path d="M12 22c-.5-5 1-9 4-12"/></svg>
+      <span>Eva i Provence<small>Middelhavsmagi</small></span>
+    </a>
+  </div>
+</div>
+
+<!-- BEFORE: tilbudet er ikke åpnet ennå -->
+<section class="hero" data-state-show="before">
+  <div class="wrap msg">
+    <div class="eyebrow">Januar-tilbudet</div>
+    <h1>Åpner lørdag 2. januar <em style="white-space:nowrap">kl. 08.00</em></h1>
+    <p class="lede">Januar-prisen på MiddelhavsMagi er ikke åpnet ennå. Kom tilbake hit fra lørdag 2. januar kl. 08.00.</p>
+  </div>
+</section>
+
+<!-- CLOSED: tilbudet er stengt -->
+<section class="hero" data-state-show="closed">
+  <div class="wrap msg">
+    <div class="eva"><img src="img/eva-smil.jpg" alt="Eva smiler ute i Provence"></div>
+    <h1>Januar-tilbudet <em>er stengt</em></h1>
+    <p class="lede">Tilbudet gjaldt til onsdag 6. januar kl. 23.59. Takk for at du var med!</p>
+    <a class="btn" href="https://evaiprovence.no">Gå til evaiprovence.no →</a>
+  </div>
+</section>
+
+<!-- OPEN -->
+<main data-state-show="open">
+  <section class="hero" id="betal">
+    <div class="wrap">
+      <div class="intro">
+        <div class="eyebrow">Januar-tilbudet · 2.–6. januar</div>
+        <h1>Bli med i <em>MiddelhavsMagi</em></h1>
+        <p class="lede">Legg til, ikke kutt – så det blir måten du lager mat på, ikke bare i januar.</p>
+      </div>
+
+      <div class="co-grid">
+        <div class="card">
+          <div class="order">
+            <img src="img/linsegryte.jpg" alt="En gryte med linser, tomat og urter">
+            <div><b>Fra MiddagsMas til MiddelhavsMagi</b><span>Hele kurset · 12 måneder</span></div>
+          </div>
+          <div class="price"><span class="lbl">Januar-pris</span><s>9.997 kr</s><b>5.997 kr</b></div>
+          <div class="pay">
+            <div class="deadline">Tilbudet gjelder til onsdag 6. januar kl. 23.59</div>
+            <div class="countdown" role="timer" aria-label="Tid igjen til tilbudet stenger" data-countdown><div class="cd"><b data-cd="d">0</b><span>dager</span></div><div class="cd"><b data-cd="h">00</b><span>timer</span></div><div class="cd"><b data-cd="m">00</b><span>min</span></div><div class="cd"><b data-cd="s">00</b><span>sek</span></div></div>
+            <div class="pay-stack">
+              <a class="pay-btn pay-vipps" href="#betal" data-pay="vipps-mobilepay">Betal med Vipps</a>
+              <a class="pay-btn pay-klarna" href="#betal" data-pay="stripe-klarna">Del opp med Klarna</a>
+              <a class="pay-btn pay-card" href="#betal" data-pay="stripe">Betal med kort</a>
+            </div>
+            <p class="missing" data-missing><span class="ph">⟦Betalingslenke mangler: Edpay-tilbud for 5.997 kr (EDPAY_OFFER i skriptet)⟧</span></p>
+            <p class="pay-note">Del opp med Klarna: <span class="ph">⟦fra … kr/mnd – sjekk i Edpay⟧</span></p>
+            <div class="trust"><span>🔒 Sikker betaling</span><span><span class="ph">⟦Garanti: vilkår – Eva bekrefter⟧</span></span></div>
+          </div>
+        </div>
+
+        <div class="brief">
+          <div class="eyebrow">Dette får du</div>
+          <h2>Hele systemet, <em>i 12 måneder</em></h2>
+          <ul class="list">
+            <li><strong>Over 100 oppskrifter,</strong> med ukemenyer og ferdige handlelister.</li>
+            <li><strong>10 moduler</strong> med steg-for-steg-videoer.</li>
+            <li><strong>To livesendinger med meg</strong> hver måned.</li>
+            <li><strong>En privat Facebook-gruppe</strong> der vi deler underveis.</li>
+            <li><span class="ph">⟦Tilgang med en gang – og ukemenyen for uke 1 klar med en gang? Eva bekrefter⟧</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:clamp(8px,2vw,24px)">
+    <div class="wrap">
+      <div class="center">
+        <div class="eyebrow">Spørsmål og svar</div>
+        <h2>Lurer du på noe?</h2>
+      </div>
+      <div class="faq">
+        <details><summary>Hva koster kurset?</summary><p>5.997 kr hvis du blir med senest onsdag 6. januar kl. 23.59. Vanlig pris er 9.997 kr.</p></details>
+        <details><summary>Når kan jeg begynne?</summary><p><span class="ph">⟦Tilgang med en gang? Ukemenyen for uke 1 klar med en gang? Eva bekrefter⟧</span></p></details>
+        <details><summary>Kan jeg dele opp betalingen?</summary><p>Ja. Du kan betale med Vipps, Klarna eller kort. Med Klarna: <span class="ph">⟦fra … kr/mnd – sjekk i Edpay⟧</span></p></details>
+        <details><summary>Er dette en diett?</summary><p>Nei. Legg til, ikke kutt. Du lærer å lage god mat du gleder deg til – ingen forbud, ingenting å telle.</p></details>
+        <details><summary>Hva hvis kurset ikke passer for meg?</summary><p><span class="ph">⟦Garantivilkår – Eva bekrefter⟧</span></p></details>
+        <details><summary>Hva skjer etter 12 måneder?</summary><p><span class="ph">⟦Hva skjer etter 12 måneder – Eva bekrefter⟧</span></p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section final">
+    <div class="wrap center">
+      <h2>Klar til å <em>begynne?</em></h2>
+      <div class="card">
+        <div class="price"><span class="lbl">Januar-pris</span><s>9.997 kr</s><b>5.997 kr</b></div>
+        <div class="pay">
+          <div class="deadline">Tilbudet gjelder til onsdag 6. januar kl. 23.59</div>
+          <div class="pay-stack">
+            <a class="pay-btn pay-vipps" href="#betal" data-pay="vipps-mobilepay">Betal med Vipps</a>
+            <a class="pay-btn pay-klarna" href="#betal" data-pay="stripe-klarna">Del opp med Klarna</a>
+            <a class="pay-btn pay-card" href="#betal" data-pay="stripe">Betal med kort</a>
+          </div>
+          <p class="missing" data-missing><span class="ph">⟦Betalingslenke mangler⟧</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p data-state-show="open">Ved å fortsette godtar du Eva i Provence sine generelle vilkår og betingelser.</p>
+  <p>© 2027 Eva i Provence · Saint Jeannet, France · <a href="mailto:eva@evaiprovence.no">eva@evaiprovence.no</a></p>
+</footer>
+
+<script>
+(function(){
+  // Edpay-tilbud for 5.997 kr (tallet etter /offer/112/). Tom = knappene peker til #betal og en gul merknad vises.
+  // Merk: Black Friday-onsdagens tilbud 112/10365 er også 5.997 kr, men kan bære Black Friday-navnet i Edpay-kassen.
+  var EDPAY_OFFER = "";
+  var DEADLINE = '2027-01-06T23:59';
+
+  // Oslo-tid → UTC (samme logikk som video.html).
+  function osloOffset(ms){
+    var p={};new Intl.DateTimeFormat('en-US',{timeZone:'Europe/Oslo',hourCycle:'h23',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',second:'2-digit'})
+      .formatToParts(new Date(ms)).forEach(function(x){p[x.type]=+x.value;});
+    return Date.UTC(p.year,p.month-1,p.day,p.hour,p.minute,p.second)-ms;
+  }
+  function osloToUtc(s){
+    var m=s.match(/(\d+)-(\d+)-(\d+)T(\d+):(\d+)/),g=Date.UTC(+m[1],m[2]-1,+m[3],+m[4],+m[5]);
+    return g-osloOffset(g-osloOffset(g));
+  }
+  var STATES=[{name:'before'},{name:'open',from:'2027-01-02T08:00'},{name:'closed',from:'2027-01-07T00:00'}];
+  var preview=new URLSearchParams(location.search).get('state'),state;
+  if(STATES.some(function(s){return s.name===preview;}))state=preview;
+  else{preview=null;state='before';STATES.forEach(function(s){if(s.from&&Date.now()>=osloToUtc(s.from))state=s.name;});}
+
+  document.documentElement.setAttribute('data-state',state);
+  document.querySelectorAll('[data-state-show]').forEach(function(el){el.hidden=el.getAttribute('data-state-show').split(' ').indexOf(state)<0;});
+  document.querySelectorAll('.preview-bar a').forEach(function(a){a.setAttribute('aria-current',a.getAttribute('data-state')===state?'true':'false');});
+
+  if(EDPAY_OFFER){
+    document.querySelectorAll('[data-pay]').forEach(function(a){a.href='https://app.edpay.no/offer/112/'+EDPAY_OFFER+'/'+a.getAttribute('data-pay');});
+    document.querySelectorAll('[data-missing]').forEach(function(el){el.hidden=true;});
+  }
+  if(state!=='open')return;
+
+  var target=osloToUtc(DEADLINE)+59000,el=document.querySelector('[data-countdown]');
+  function p(n){return(n<10?'0':'')+n;}
+  function tick(){
+    var t=Math.max(0,target-Date.now());
+    if(preview&&(t===0||t>5*864e5))t=((1*24+4)*3600+17*60+42)*1000; // stable demo value in previews
+    var s=Math.floor(t/1000),h=Math.floor(s/3600);
+    el.querySelector('[data-cd=d]').textContent=Math.floor(h/24);
+    el.querySelector('[data-cd=h]').textContent=p(h%24);
+    el.querySelector('[data-cd=m]').textContent=p(Math.floor(s%3600/60));
+    el.querySelector('[data-cd=s]').textContent=p(s%60);
+  }
+  tick();setInterval(tick,1000);
+})();
+</script>
+</body>
+</html>
