@@ -124,13 +124,14 @@ EMAILS = [
 # ---- 2.–6. januar: video, live and sales (written 21.12, from Eva's 15.12 lines) ----
 SALES_URL = "https://challenge.evaiprovence.no/januar-kurs"
 ZOOM = "#zoom-lenke"  # ⟦Zoom-lenke⟧: Eva sends the Zoom link; replace before scheduling Q1, S1, S2
-PRICE = "**5.997 kr** (ordinær pris 9.997 kr) · Klarna: ⟦beløp⟧ per måned"
+PRICE = "**5.997 kr** (ordinær pris 9.997 kr) · Klarna: ⟦fra 260 kr⟧ per måned · 14 dagers garanti"
 PS_LIVE = PS_NOT_REC + " Har du et spørsmål du vil ha svar på, kan du bare svare på denne e-posten."
 COURSE = ["Over 100 oppskrifter, ukemenyer og handlelister",
           "10 moduler med steg-for-steg-videoer",
           "To livesendinger med meg hver måned",
           "Samhold og oppfølging i en egen Facebook-gruppe",
-          "12 måneder sammen med meg"]
+          "12 måneder sammen med meg",
+          "3 bonuser: «Fra krasj til ro», «Kutt matutgiftene, ikke matgleden» og «14 dagers kroppsreset»"]
 LIVE_PART = ("Tirsdag 5. januar kl. 19 · Q&A + matprepp, live på Zoom",
              "Jeg svarer på spørsmålene dine og viser deg hvordan jeg forbereder ukas middager – på én time. "
              "Lenken kommer på e-post tirsdag morgen.")
@@ -267,7 +268,7 @@ SALES = [
             ("p", "I dag er siste dag. I kveld kl. 23.59 stenger januartilbudet på MiddelhavsMagi."),
             ("p", "Har du sett videoen og tenkt «i år vil jeg gjøre det annerledes»? Da er dette en enkel måte å begynne på – med en plan, og med meg ved siden av deg i 12 måneder."),
             ("h", "Kort oppsummert"),
-            ("list", COURSE[:4] + ["⟦Tilgang med en gang, med ukemenyen for uke 1⟧", "⟦Garanti: vilkår⟧"]),
+            ("list", COURSE[:4] + [COURSE[5], "Tilgang med en gang", "14 dagers garanti: passer det ikke, får du alle pengene tilbake"]),
             ("note", PRICE + " · bare i dag, til kl. 23.59"),
             ("button", ("Bli med før i kveld →", SALES_URL)),
             ("p", "Legg til, ikke kutt. Det er hele januar i fire ord."),
