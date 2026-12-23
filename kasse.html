@@ -217,7 +217,7 @@
               <a class="pay-btn pay-card" href="#betal" data-pay="stripe">Betal med kort</a>
             </div>
             <div class="trust"><span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Sikker betaling</span><span>14 dagers garanti</span></div>
-            <p class="pay-note">Del opp med Klarna: <span class="ph">⟦fra 260 kr/mnd – sjekk i Edpay⟧</span></p>
+            <p class="pay-note">Del opp med Klarna: fra 223 kr/mnd</p>
             <p class="missing" data-missing><span class="ph">⟦Betalingslenke mangler: Edpay-tilbud for 5.997 kr (EDPAY_OFFER i skriptet)⟧</span></p>
           </div>
         </div>
@@ -247,7 +247,7 @@
       <div class="faq">
         <details><summary>Hva koster kurset?</summary><p>5.997 kr hvis du blir med senest onsdag 6. januar kl. 23.59. Vanlig pris er 9.997 kr.</p></details>
         <details><summary>Når kan jeg begynne?</summary><p>Med en gang. Du får tilgang så snart du har betalt, og bonusguiden «Fra krasj til ro» får du i samme øyeblikk. Du bestemmer tempoet selv: noen er ferdige på ti uker, andre bruker ti måneder.</p></details>
-        <details><summary>Kan jeg dele opp betalingen?</summary><p>Ja. Du kan betale med Vipps, Klarna eller kort. Med Klarna: <span class="ph">⟦fra 260 kr/mnd – sjekk i Edpay⟧</span></p></details>
+        <details><summary>Kan jeg dele opp betalingen?</summary><p>Ja. Du kan betale med Vipps, Klarna eller kort. Med Klarna: fra 223 kr/mnd</p></details>
         <details><summary>Er dette en diett?</summary><p>Nei. Legg til, ikke kutt. Du lærer å lage god mat du gleder deg til – ingen forbud, ingenting å telle.</p></details>
         <details><summary>Hva hvis kurset ikke passer for meg?</summary><p>Du har 14 dagers garanti. Gå inn, se de to første modulene og lag dine første middelhavsmiddager. Passer det ikke for deg, sender du meg en e-post innen 14 dager, så får du alle pengene tilbake. Ingen spørsmål.</p></details>
         <details><summary>Hva skjer etter 12 måneder?</summary><p><span class="ph">⟦Hva skjer etter 12 måneder – Eva bekrefter⟧</span></p></details>
@@ -283,8 +283,8 @@
 <script>
 (function(){
   // Edpay-tilbud for 5.997 kr (tallet etter /offer/112/). Tom = knappene peker til #betal og en gul merknad vises.
-  // Merk: Black Friday-onsdagens tilbud 112/10365 er også 5.997 kr, men kan bære Black Friday-navnet i Edpay-kassen.
-  var EDPAY_OFFER = "";
+  // 112/10365 er Edpay-tilbudet bak Kajabi-offeret «Nyttår» 5.997 kr (Eva 23.12: bruk samme offer). Sjekk at navnet i Edpay-kassen ikke sier Black Friday.
+  var EDPAY_OFFER = "10365";
   var DEADLINE = '2027-01-06T23:59';
 
   // Oslo-tid → UTC (samme logikk som video.html).
