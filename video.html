@@ -76,7 +76,7 @@
      background:radial-gradient(1100px 520px at 92% -12%, rgba(220,233,241,.95), transparent 64%),radial-gradient(760px 460px at -10% 110%, rgba(220,233,241,.7), transparent 62%),var(--bg)}
   .badge{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:7px 12px;border-radius:8px;background:var(--sky);color:var(--ink)}
   .badge .dot{width:8px;height:8px;border-radius:50%;background:var(--tomato)}
-  .hero h1{margin:16px auto 12px;max-width:16ch}
+  .hero h1{margin:16px auto 12px;max-width:none;white-space:nowrap;font-size:clamp(30px,7.4vw,62px)}
   .hero .lede{max-width:640px;margin:0 auto 28px}
   .video{position:relative;max-width:900px;margin:0 auto;aspect-ratio:16/9;border-radius:var(--r-lg);overflow:hidden;background:var(--ink);border:4px solid #fff;box-shadow:0 30px 60px -24px rgba(34,50,61,.45)}
   .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
@@ -96,6 +96,7 @@
     .video:has(.play.low:not([hidden]))>img{aspect-ratio:16/9;height:auto}
   }
   .after{max-width:640px;margin:28px auto 0}
+  .after .ask{font-family:var(--serif);font-size:clamp(22px,3.4vw,28px);line-height:1.3;color:var(--ink);margin:0 0 18px}
   .plan{list-style:none;margin:0 auto 22px;padding:0;display:grid;gap:10px;text-align:left}
   .plan li{background:#fff;border:1px solid var(--hair);border-left:4px solid var(--tomato);border-radius:12px;padding:13px 18px;box-shadow:var(--shadow-soft);color:var(--ink)}
   .plan b{display:block;font-size:14px;letter-spacing:.1em;text-transform:uppercase;color:var(--tomato-deep);margin-bottom:2px}
@@ -251,7 +252,7 @@
       </div>
 
       <div class="after" data-state-show="open">
-        <p>Vil du ha hele systemet? Tilbudet ligger rett under – til <span class="nowrap">onsdag 6. januar</span> <span class="nowrap">kl. 23.59</span>.</p>
+        <p class="ask">Vil du lære å lage mat som smaker ferie – samtidig som du tar vare på deg selv, hver eneste dag?</p>
         <a class="btn" href="#tilbud" data-sticky-hide>Se tilbudet ↓</a>
       </div>
     </div>
@@ -259,7 +260,7 @@
     <div class="closed" data-state-show="closed">
       <div class="eva"><img src="img/eva-smil.jpg" alt="Eva smiler ute i Provence" width="750" height="1000"></div>
       <h1>Takk for at du var med!</h1>
-      <p class="lede" style="max-width:600px;margin:0 auto 24px">Videoen og januar-tilbudet stengte onsdag 6. januar kl. 23.59. Jeg håper du fikk med deg noe du kan glede deg over på kjøkkenet – hele året.</p>
+      <p class="lede" style="max-width:600px;margin:0 auto 24px">Videoen og nyttårstilbudet stengte onsdag 6. januar kl. 23.59. Jeg håper du fikk med deg noe du kan glede deg over på kjøkkenet – hele året.</p>
       <a class="btn" href="https://evaiprovence.no">Gå til evaiprovence.no →</a>
     </div>
   </div>
@@ -272,9 +273,9 @@
         <div class="eyebrow">I videoen</div>
         <h2>Det viktigste, samlet – akkurat når du trenger det</h2>
         <ul class="list">
-          <li><strong>Hvorfor dietter sjelden varer,</strong> og hvorfor det ikke handler om viljestyrke.</li>
-          <li><strong>De fire smaksgrepene</strong> vi bruker i nesten hvert måltid her i Provence: krydder, syre, fett og struktur.</li>
-          <li><strong>Slik ser tallerkenen ut i praksis</strong> – og hvorfor det handler om å legge til, ikke kutte.</li>
+          <li><strong>Hvorfor januardietten sjelden overlever februar</strong> – og hvorfor det ikke handler om viljestyrke.</li>
+          <li><strong>De fire smaksgrepene</strong> vi bruker i nesten hvert måltid her i Provence.</li>
+          <li><strong>Hvordan du setter sammen en tallerken</strong> som smaker så godt at du glemmer at den er sunn.</li>
         </ul>
         <p class="quote">«Én time på søndag – og resten av uka står middagen nesten klar når du kommer hjem.»</p>
       </div>
@@ -290,9 +291,9 @@
   <section class="section offer" id="tilbud">
     <div class="wrap">
       <div class="head">
-        <div class="eyebrow">Januar-tilbudet · 2.–6. januar</div>
+        <div class="eyebrow">Nyttårstilbudet · 2.–6. januar</div>
         <h2>Gjør det til <em>måten du lager mat på</em></h2>
-        <p class="lede" style="margin-top:12px">«Dette var én søndag. I kurset får du hele systemet – så det blir måten du lager mat på, ikke bare i januar.»</p>
+        <p class="lede" style="margin-top:12px">Tenk deg om noen uker. Du åpner kjøleskapet og vet hva du skal lage. Maten smaker så godt at du glemmer at den er sunn. Du har energi til en tur etter jobb, og klokka tre drømmer du ikke lenger om sjokoladen i skuffen. Og du kjenner deg mer som deg selv igjen.</p>
       </div>
       <div class="stack">
         <div class="photo collage"><img src="img/kurs-innhold.jpg" alt="Alt du får i MiddelhavsMagi: moduler, over 100 oppskrifter, tracker, kursplan og bonuser" width="1400" height="907" loading="lazy" decoding="async"></div>
@@ -304,11 +305,11 @@
             <li><strong>10 moduler</strong> med steg-for-steg-videoer.</li>
             <li><strong>To livesendinger med meg</strong> hver måned.</li>
             <li><strong>En privat Facebook-gruppe</strong> der vi deler underveis.</li>
-            <li><strong>Tilgang med en gang.</strong> Bonusguiden «Fra krasj til ro» får du i det øyeblikket du melder deg på.</li>
+            <li><strong>Tilgang med en gang</strong> – du kan starte på første ukemeny allerede i dag.</li>
             <li><strong>+ 3 bonuser:</strong> «Fra krasj til ro» – guide mot søtsuget, «Kutt matutgiftene, ikke matgleden» og «14 dagers kroppsreset».</li>
           </ul>
         </div>
-        <div class="price"><span class="lbl">Januar-pris · Samme pris alle dager <span class="nowrap">2.–6. januar</span></span><s><span class="nowrap">9.997 kr</span></s><b class="nowrap">5.997 kr</b></div>
+        <div class="price"><span class="lbl">Nyttårstilbud · Samme pris alle dager <span class="nowrap">2.–6. januar</span></span><s><span class="nowrap">9.997 kr</span></s><b class="nowrap">5.997 kr</b></div>
         <div class="buy" data-sticky-hide>
           <div class="deadline">Tilbudet stenger <span class="nowrap">onsdag 6. januar</span> <span class="nowrap">kl. 23.59</span>.</div>
           <div class="countdown" role="timer" aria-label="Tid igjen til tilbudet stenger" data-countdown="2027-01-06T23:59"><div class="cd"><b data-cd="d">0</b><span>dager</span></div><div class="cd"><b data-cd="h">00</b><span>timer</span></div><div class="cd"><b data-cd="m">00</b><span>min</span></div><div class="cd"><b data-cd="s">00</b><span>sek</span></div></div>
@@ -344,7 +345,7 @@
       </div>
       <div class="eyebrow center" style="margin-top:48px">Meldinger jeg har fått underveis</div>
       <div class="chat-row">
-        <div class="chat-shot"><img src="https://kajabi-storefronts-production.s3.amazonaws.com/file-uploads/sites/2147492119/images/768a7-c228-ff2f-7da6-7ac408b2f86_image_7_.png" alt="Melding fra deltaker" loading="lazy" decoding="async"></div>
+        <div class="chat-shot"><img src="img/chat-torunn.png" alt="Melding fra deltaker" loading="lazy" decoding="async"></div>
         <div class="chat-shot"><img src="https://kajabi-storefronts-production.s3.amazonaws.com/file-uploads/sites/2147492119/images/4666f66-a840-7a35-1ffb-bd5b7b75e10_image_8_.png" alt="Melding fra deltaker" loading="lazy" decoding="async"></div>
       </div>
     </div>
@@ -359,7 +360,7 @@
           <h2>Spørretime + matprepp med meg</h2>
           <p>Jeg svarer på spørsmålene dine – og viser deg hvordan jeg forbereder uka.</p>
           <p class="quote" style="margin-top:0;font-size:clamp(20px,2.4vw,24px)">«Én time på søndag – og resten av uka står middagen nesten klar når du kommer hjem.»</p>
-          <p class="callout"><strong>Spørretimen tas ikke opp.</strong> Vil du ha svar på spørsmålet ditt, må du være med live.</p>
+          <p class="callout"><strong>Spørretimen tas ikke opp.</strong> Få svar på spørsmålet ditt – og oppskriftene, bare for deg som er med live.</p>
           <a class="btn ghost" href="#" data-zoom>Bli med på Zoom →</a>
         </div>
       </div>
@@ -389,7 +390,7 @@
   <section class="section final" data-sticky-hide>
     <div class="wrap">
       <h2>En ny start <em>som varer</em></h2>
-      <p class="lede" style="margin:10px auto 24px;max-width:600px">Legg til, ikke kutt – så det blir måten du lager mat på, ikke bare i januar.</p>
+      <p class="lede" style="margin:10px auto 24px;max-width:600px">Legg til, ikke kutt – så det gode blir en vane som varer.</p>
       <a class="btn" href="#tilbud" data-buy>Ja, jeg vil bli med for 5.997 kr →</a>
       <p class="meta"><span class="nowrap">Vanlig pris 9.997 kr</span> · Tilbudet stenger <span class="nowrap">onsdag 6. januar</span> <span class="nowrap">kl. 23.59</span></p>
     </div>
