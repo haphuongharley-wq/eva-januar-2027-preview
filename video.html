@@ -121,6 +121,21 @@
   .stack .photo{aspect-ratio:16/9;overflow:hidden}
   .stack .photo img{width:100%;height:100%;object-fit:cover}
   .stack .body{padding:clamp(20px,4vw,32px)}
+  .stack .photo.collage{aspect-ratio:auto;background:#fff;padding:16px 16px 0}
+  .stack .photo.collage img{height:auto;object-fit:contain}
+
+  /* Testimonials */
+  .quote-grid{display:grid;grid-template-columns:1fr;gap:18px;margin-top:28px}
+  .q-card{background:#fff;border:1px solid var(--hair);border-radius:var(--r);padding:24px 24px 22px;display:flex;flex-direction:column;box-shadow:var(--shadow-soft)}
+  .q-card .stars{color:#B8862B;letter-spacing:.12em;font-size:15px;margin-bottom:4px}
+  .q-card .q-title{font-weight:700;color:var(--ink);margin-bottom:12px}
+  .q-card blockquote{margin:0 0 18px;font-family:var(--serif);font-style:italic;font-size:21px;line-height:1.35;color:var(--ink);flex:1}
+  .sig-name{font-family:var(--serif);font-style:italic;font-weight:600;font-size:26px;color:var(--ink);line-height:1.15;display:block}
+  .sig-place{display:block;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-top:5px}
+  .chat-row{display:grid;grid-template-columns:1fr;gap:18px;max-width:820px;margin:18px auto 0}
+  .chat-shot{background:#fff;border:1px solid var(--hair);border-radius:var(--r-lg);padding:12px;box-shadow:var(--shadow-soft)}
+  .chat-shot img{border-radius:var(--r-sm)}
+  @media (min-width:760px){.quote-grid{grid-template-columns:repeat(3,1fr)}.chat-row{grid-template-columns:1fr 1fr;align-items:start}}
   .stack h3{margin-bottom:4px}
   .stack .sub{color:var(--muted);font-size:16px;margin-bottom:8px}
   .price{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:center;gap:4px 14px;background:var(--tomato);color:#fff;padding:18px 20px;text-align:center}
@@ -280,7 +295,7 @@
         <p class="lede" style="margin-top:12px">«Dette var én søndag. I kurset får du hele systemet – så det blir måten du lager mat på, ikke bare i januar.»</p>
       </div>
       <div class="stack">
-        <div class="photo"><img src="img/linsegryte.jpg" alt="En gryte med linser, tomat og urter" width="1100" height="825" loading="lazy" decoding="async"></div>
+        <div class="photo collage"><img src="img/kurs-innhold.jpg" alt="Alt du får i MiddelhavsMagi: moduler, over 100 oppskrifter, tracker, kursplan og bonuser" width="1400" height="907" loading="lazy" decoding="async"></div>
         <div class="body">
           <h3>Fra MiddagsMas til MiddelhavsMagi</h3>
           <p class="sub">Hele kurset · 12 måneder</p>
@@ -300,6 +315,37 @@
           <a class="btn" href="#tilbud" data-buy>Ja, jeg vil bli med i MiddelhavsMagi →</a>
           <p class="pay-note">Vipps · Klarna · kort<br>Del opp med Klarna: fra 223 kr/mnd<br>14 dagers pengene-tilbake-garanti</p>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="background:#fff">
+    <div class="wrap">
+      <div class="center">
+        <div class="eyebrow">Hør hva andre sier</div>
+        <h2>Kvinner som har <em>kjent forskjellen</em></h2>
+      </div>
+      <div class="quote-grid">
+        <article class="q-card">
+          <span class="stars" aria-label="5 av 5 stjerner">★★★★★</span><span class="q-title">Roligere mage · mer energi</span>
+          <blockquote>«Kroppen min har det mye bedre. Betennelsen har roet seg og tarmen fungerer utmerket. Jeg har gått ned i vekt og fått mer energi. Mannen min er med på laget nå.»</blockquote>
+          <div><span class="sig-name">Kari G</span><span class="sig-place">Sandefjord</span></div>
+        </article>
+        <article class="q-card">
+          <span class="stars" aria-label="5 av 5 stjerner">★★★★★</span><span class="q-title">Enkelt å følge</span>
+          <blockquote>«Kurset har langt på veg reddet hverdagene mine. Det er utrolig pedagogisk lagt opp. Og alle oppskriftene har falt i smak – selv hos en innbarket gudbrandsdøl.»</blockquote>
+          <div><span class="sig-name">Ann Kjersti N</span><span class="sig-place">Gudbrandsdalen</span></div>
+        </article>
+        <article class="q-card">
+          <span class="stars" aria-label="5 av 5 stjerner">★★★★★</span><span class="q-title">Jevnere energi · roligere mage</span>
+          <blockquote>«Allerede nå merker jeg at energien er jevnere og bedre de fleste dagene. De dagene jeg ikke følger opp, sier magen tydelig ifra. Dette kjenner jeg er riktig for meg.»</blockquote>
+          <div><span class="sig-name">Britt</span></div>
+        </article>
+      </div>
+      <div class="eyebrow center" style="margin-top:48px">Meldinger jeg har fått underveis</div>
+      <div class="chat-row">
+        <div class="chat-shot"><img src="https://kajabi-storefronts-production.s3.amazonaws.com/file-uploads/sites/2147492119/images/768a7-c228-ff2f-7da6-7ac408b2f86_image_7_.png" alt="Melding fra deltaker" loading="lazy" decoding="async"></div>
+        <div class="chat-shot"><img src="https://kajabi-storefronts-production.s3.amazonaws.com/file-uploads/sites/2147492119/images/4666f66-a840-7a35-1ffb-bd5b7b75e10_image_8_.png" alt="Melding fra deltaker" loading="lazy" decoding="async"></div>
       </div>
     </div>
   </section>
